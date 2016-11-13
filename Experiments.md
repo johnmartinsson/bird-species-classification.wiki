@@ -1,4 +1,6 @@
-# This page contains documentation on all experiments that have been run.
+# Experiments
+
+This page contains documentation on all experiments that have been run.
 
 ## Experiment 1 : CubeRun with dogs and cats
 
