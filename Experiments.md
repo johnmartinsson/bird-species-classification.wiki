@@ -21,8 +21,8 @@ multi-label data either.
 
 The recommended setup for multi-label data is:
 
-  - loss function : binary cross entropy
-  - output layer  : sigmoid activation function
+  - loss function : __binary cross entropy__
+  - output layer  : __sigmoid activation function__
 
 The accuracy of the model continued to improve for ~25 epochs, then it got stuck at ~40% training, and validation accuracy. Results in commit: 4322e86631da107f00fef65e85320d3bb84a4712
 
