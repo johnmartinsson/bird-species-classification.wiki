@@ -47,3 +47,14 @@ Needed improvements:
 * The validation set MUST be separate from the training set, otherwise it will not be possible to observe overfitting.
 
 Predictions in commit: 8ec1e24d4f2a21003624b12968fcc2e12e1efe32
+
+## Experiment 4 : CubeRun with MLSP 2013
+
+The validation set is separate from the training set in this model, and the training was only for 20 epochs.
+
+* The training accuracy rose from ~90% to ~99% during the first 20 epochs.
+* The validation accuracy stayed around ~94% for all epochs.
+* The validation loss decressed from ~0.23 to ~0.03 during the first 20 epochs.
+* The validation loss decreased from ~0.6 to ~0.25 during the first 10 epochs, then it started increasing to around ~0.4 during the last 10 epochs.
+
+This indicates that the model starts to get overfitted already after 10 epochs, which may explain that the last model (60 epochs) performed so badly on the test data set.
