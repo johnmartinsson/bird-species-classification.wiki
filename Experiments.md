@@ -1,11 +1,11 @@
 # Experiments
 
+This page contains documentation on all experiments that have been run during the development of the baseline.
+
 * [Experiment 1](#experiment-1)
 * [Experiment 2](#experiment-2)
 * [Experiment 3](#experiment-3)
 * [Experiment 4](#experiment-4)
-
-This page contains documentation on all experiments that have been run.
 
 # Experiment 1
 
