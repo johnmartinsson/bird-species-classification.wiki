@@ -57,6 +57,6 @@ The validation set is separate from the training set in this model, and the trai
 * The validation loss decressed from ~0.23 to ~0.03 during the first 20 epochs.
 * The validation loss decreased from ~0.6 to ~0.25 during the first 10 epochs, then it started increasing to around ~0.4 during the last 10 epochs.
 
-This indicates that the model starts to get overfitted already after 10 epochs, which may explain that the last model (60 epochs) performed so badly on the test data set.
+This indicates that the model __starts to get overfitted already after 10 epochs__, which may explain that the last model (60 epochs) performed so badly on the test data set.
 
 Results in commit: 27f64986d6d00490837b03d8e10ff83dea789eeb
