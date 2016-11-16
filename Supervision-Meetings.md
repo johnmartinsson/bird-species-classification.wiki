@@ -1,3 +1,9 @@
+# Supervision Meetings
+
+This page contains some notes, and questions for the weekly meetings.
+
+* [Week 3](#week-3)
+
 # Week 3
 
 __Questions__:
