@@ -6,7 +6,7 @@ This page contains documentation on all experiments that have been run.
 
 A CubeRun model was trained using Keras built in _flow_from_directory_ function. The function infers classes based on directory structure. The model was trained on 1000 pictures of cats, and 1000 pictures of dogs. It was validated on 400 pictures of cats, and 400 pictures of dogs. It reached an accuracy of 96% on the training set, and 83% on the validation set.
 
-Results in commit: d03ab0923c171185fc110c1868b2dc3a6b39829e
+Results in commit: [d03ab0923c171185fc110c1868b2dc3a6b39829e](https://github.com/johnmartinsson/bird-species-classification/commit/d03ab0923c171185fc110c1868b2dc3a6b39829e)
 
 ## Experiment 2 : CubeRun with MLSP 2013
 
@@ -28,7 +28,8 @@ The recommended setup for multi-label data is:
 
 The accuracy of the model continued to improve for ~25 epochs, then it got stuck at ~40% training, and validation accuracy.
 
-Results in commit: 4322e86631da107f00fef65e85320d3bb84a4712
+Results in commit: [4322e86631da107f00fef65e85320d3bb84a4712](https://github.com/johnmartinsson/bird-species-classification/commit/4322e86631da107f00fef65e85320d3bb84a4712)
+
 
 ## Experiment 3 : CubeRun with MLSP 2013
 The model uses binary cross entropy, adadelta optimization and accuracy as
@@ -46,7 +47,8 @@ Needed improvements:
 * The accuracy measure should use some sort of recall, i.e., the model should get penalized for predicting wrong classes.
 * The validation set MUST be separate from the training set, otherwise it will not be possible to observe overfitting.
 
-Predictions in commit: 8ec1e24d4f2a21003624b12968fcc2e12e1efe32
+Predictions in commit: [8ec1e24d4f2a21003624b12968fcc2e12e1efe32](https://github.com/johnmartinsson/bird-species-classification/commit/8ec1e24d4f2a21003624b12968fcc2e12e1efe32)
+
 
 ## Experiment 4 : CubeRun with MLSP 2013
 
@@ -59,4 +61,4 @@ The validation set is separate from the training set in this model, and the trai
 
 This indicates that the model __starts to get overfitted already after 10 epochs__, which may explain that the last model (60 epochs) performed so badly on the test data set.
 
-Results in commit: 27f64986d6d00490837b03d8e10ff83dea789eeb
+Results in commit: [27f64986d6d00490837b03d8e10ff83dea789eeb](https://github.com/johnmartinsson/bird-species-classification/commit/27f64986d6d00490837b03d8e10ff83dea789eeb)
