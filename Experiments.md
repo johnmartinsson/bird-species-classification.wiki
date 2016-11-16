@@ -1,14 +1,23 @@
 # Experiments
 
+* [Experiment 1](##experiment-1)
+* [Experiment 2](##experiment-2)
+* [Experiment 3](##experiment-3)
+* [Experiment 4](##experiment-4)
+
 This page contains documentation on all experiments that have been run.
 
-## Experiment 1 : CubeRun with dogs and cats
+## Experiment 1
+
+__CubeRun with dogs and cats__
 
 A CubeRun model was trained using Keras built in _flow_from_directory_ function. The function infers classes based on directory structure. The model was trained on 1000 pictures of cats, and 1000 pictures of dogs. It was validated on 400 pictures of cats, and 400 pictures of dogs. It reached an accuracy of 96% on the training set, and 83% on the validation set.
 
 Results in commit: [d03ab0923c171185fc110c1868b2dc3a6b39829e](https://github.com/johnmartinsson/bird-species-classification/commit/d03ab0923c171185fc110c1868b2dc3a6b39829e)
 
-## Experiment 2 : CubeRun with MLSP 2013
+## Experiment 2
+
+__CubeRun with MLSP 2013__
 
 The model uses categorical cross entropy, adadelta optimization and accuracy as
 metric. Categorical cross enropy is NOT recommended for multi-label data, and
@@ -31,7 +40,10 @@ The accuracy of the model continued to improve for ~25 epochs, then it got stuck
 Results in commit: [4322e86631da107f00fef65e85320d3bb84a4712](https://github.com/johnmartinsson/bird-species-classification/commit/4322e86631da107f00fef65e85320d3bb84a4712)
 
 
-## Experiment 3 : CubeRun with MLSP 2013
+## Experiment 3
+
+__CubeRun with MLSP 2013__
+
 The model uses binary cross entropy, adadelta optimization and accuracy as
 metric.
 
@@ -50,7 +62,9 @@ Needed improvements:
 Predictions in commit: [8ec1e24d4f2a21003624b12968fcc2e12e1efe32](https://github.com/johnmartinsson/bird-species-classification/commit/8ec1e24d4f2a21003624b12968fcc2e12e1efe32)
 
 
-## Experiment 4 : CubeRun with MLSP 2013
+## Experiment 4
+
+__CubeRun with MLSP 2013__
 
 The validation set is separate from the training set in this model, and the training was only for 20 epochs.
 
