@@ -25,3 +25,19 @@ The recommended setup for multi-label data is:
   - output layer  : sigmoid activation function
 
 The accuracy of the model continued to improve for ~25 epochs, then it got stuck at ~40% training, and validation accuracy. Results in commit: 4322e86631da107f00fef65e85320d3bb84a4712
+
+## Experiment 3 : CubeRun with MLSP 2013
+The model uses binary cross entropy, adadelta optimization and accuracy as
+metric.
+
+The output layer uses a sigmoid activation function.
+
+The accuracy of the model improved to nearly 100%, when run for 60 epochs, on the training data. The model achieves a 95% accuracy on the test set. However, this is misleading as the model would achive 100% accuracy simply by assigning every class to each data point.
+
+The model predictions were checked manually against the ground truth on both training data, and test data. The training data looked really good, however, the predictions on test data did not look so good. The model has probably been overfitted to the training data. The results after each epoch were lost by mistake, but since this is just a way of getting closer to a working model / pipeline, this is not such a big deal.
+
+Using __binary cross entropy__ and __sigmoid activation__ did improve the results.
+
+Needed improvements:
+* The accuracy measure should use some sort of recall, i.e., the model should get penalized for predicting wrong classes.
+* The validation set MUST be separate from the training set, otherwise it will not be possible to observe overfitting.
