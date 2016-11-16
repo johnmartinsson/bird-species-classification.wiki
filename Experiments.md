@@ -41,3 +41,5 @@ Using __binary cross entropy__ and __sigmoid activation__ did improve the result
 Needed improvements:
 * The accuracy measure should use some sort of recall, i.e., the model should get penalized for predicting wrong classes.
 * The validation set MUST be separate from the training set, otherwise it will not be possible to observe overfitting.
+
+Predictions in commit: 8ec1e24d4f2a21003624b12968fcc2e12e1efe32
