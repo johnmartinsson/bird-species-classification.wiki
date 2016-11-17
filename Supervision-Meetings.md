@@ -20,4 +20,4 @@ __Answers__:
 1. Use baseline specifications, and take it from there.
 2. Empirically test the methods, and try to reproduce the results as close as possible to the paper.
 3. Since they write "we follow quire closely" it can be assumed that the same method is used in their paper.
-4. Empirically test with sinusoids, and see if it works. I.e., confirm __f(s1 + s2) = f(s1) + f(s2)__, where f is a function which computes a spectrogram, and s1 and s2 are audio signals.
+4. Empirically test with sinusoids, and see if it works. I.e., confirm __f(s1 + s2) = f(s1) + f(s2)__, where __f__ is a function which computes a spectrogram, and __s1__ and __s2__ are audio signals.
