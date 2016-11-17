@@ -17,7 +17,7 @@ Since computing a spectrogram is simply running a Short-Time Fourier Transform (
 
     spectrogram(x1) + spectrogram(x2) = spectrogram(x1 + x2).
 
-However, this needs to be more rigourous for a formal statement. We will confirm using simple sinusoids.
+However, this needs to be more rigourous for a formal statement. We will confirm this empirically using simple sinusoids.
 
 
 [Audio Visualizer Spectrogram](http://imgur.com/vRGr1ey)
