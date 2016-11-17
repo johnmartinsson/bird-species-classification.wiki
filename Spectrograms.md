@@ -1,3 +1,3 @@
-![Audio Visualizer Spectrogram](http://imgur.com/vRGr1ey)
+[Audio Visualizer Spectrogram](http://imgur.com/vRGr1ey)
 
-![Spectrogram with masks](http://imgur.com/vws8OW6)
+[Spectrogram with masks](http://imgur.com/vws8OW6)
