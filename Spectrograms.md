@@ -4,7 +4,7 @@ The spectrogram is computed using a Han window of size 512, and an overlap of 75
 
 # Extract Noise and Signal Parts of Spectrogram
 
-The noise and signal parts of a spectrogram are extracted by computing a binary image representation of the spectrogram. The the binary image will have value zero at cell (i, j) if the value of the spectrogram at cell (i, j) is __threshold_ times larger than the i:th row median and the j:th column median of the spectrogam. We then continue to process the binary image with a couple of image filtering techniques.
+The noise and signal parts of a spectrogram are extracted by computing a binary image representation of the spectrogram. The the binary image will have value zero at cell (i, j) if the value of the spectrogram at cell (i, j) is __threshold__ times larger than the i:th row median and the j:th column median of the spectrogam. We then continue to process the binary image with a couple of image filtering techniques.
 
 * dilation, erosion, and dilation on the binary image (in that order) using a 4 by 4 neighbourhood.
 * median filtering (__this is not working at the moment, and messes up the removal of small objects somehow__)
