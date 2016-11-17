@@ -11,7 +11,8 @@ The __threshold__ is set to __3__ for signal extraction, and __2.5__ for noise e
 * dilation, erosion, and dilation on the binary image (in that order) using a 4 by 4 neighbourhood.
 * median filtering (__this is not working at the moment, and messes up the removal of small objects somehow__)
 * remove small objects which have a size smaller than __group size__ and a connectivity of 1
-* [Example of the process](http://i.imgur.com/a7DvGJB.png)
+
+ In this [example of the process](http://i.imgur.com/a7DvGJB.png) we can see the preprocessing done in the baseline which we are trying to reproduce (left), and the preprocessing done in our implementation (right).
 
 # Additively Combine Spectrograms
 
