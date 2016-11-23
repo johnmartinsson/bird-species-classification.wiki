@@ -15,8 +15,9 @@ The script pp.py can now preprocess a data set. The script is hardcoded to the m
 
 I have gotten first hand experience with for loop bottlen necks, and simply by removing the for loops in the compute_binary_mask method, and replace them with numpy array operation I got a speedup of around 30x in the wave file preprocessing.
 
-Daily take away: __Do not use iterative for loops__
-Do tomorrow: 
+__Daily take away__: Do not use iterative for loops
+
+__Do tomorrow__: 
 - [ ] Create a couple of preprocessing images and compare to Mario nips2013
 - [ ] Fix the scaling error in reshape_binary_mask
 - [ ] Start with data augmentation
