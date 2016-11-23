@@ -33,4 +33,5 @@ __Show__:
 __Questions__:
 
 1. How do we handle scaling errors in a good way?
-2. Should the data be normalized to zero mean and identity variance?
+2. What is an [parametric equalizing](https://mauritz.gitbooks.io/bird-species-classifcation-using-neural-networks/content/data-augmentation.html) function, and how should it be used?
+3. Should the data be normalized to zero mean and identity variance?
