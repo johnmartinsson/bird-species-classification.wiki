@@ -3,6 +3,7 @@
 This page contains some notes, and questions for the weekly meetings.
 
 * [Week 3](#week-3)
+* [Week 4](#week-4)
 
 # Week 3
 
@@ -22,3 +23,14 @@ __Answers__:
 2. Empirically test the methods, and try to reproduce the results as close as possible to the paper.
 3. Since they write "we follow quire closely" it can be assumed that the same method is used in their paper.
 4. Empirically test with sinusoids, and see if it works. I.e., confirm __f(s1 + s2) = f(s1) + f(s2)__, where __f__ is a function which computes a spectrogram, and __s1__ and __s2__ are audio signals.
+
+# Week 4
+__Show__:
+
+1. Reproduced noise and signal masks.
+2. Running on GPU reduces model fitting from 3-4 hours to 2-3 minutes.
+
+__Questions__:
+
+1. How do we handle scaling errors in a good way?
+2. Should the data be normalized to zero mean and identity variance?
