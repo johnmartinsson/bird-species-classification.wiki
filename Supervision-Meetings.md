@@ -25,6 +25,8 @@ __Answers__:
 4. Empirically test with sinusoids, and see if it works. I.e., confirm __f(s1 + s2) = f(s1) + f(s2)__, where __f__ is a function which computes a spectrogram, and __s1__ and __s2__ are audio signals.
 
 # Week 4
+Print out [Deep Convolutional Neural Networks and Data Augmentation for Acoustic Event Detection](https://arxiv.org/pdf/1604.07160v1.pdf)
+
 __Show__:
 
 1. Reproduced noise and signal masks.
@@ -33,5 +35,5 @@ __Show__:
 __Questions__:
 
 1. How do we handle scaling errors in a good way?
-2. What is an [parametric equalizing](https://mauritz.gitbooks.io/bird-species-classifcation-using-neural-networks/content/data-augmentation.html) function, and how should it be used?
+2. What is an [parametric equalizing](https://mauritz.gitbooks.io/bird-species-classifcation-using-neural-networks/content/data-augmentation.html) function, and how should it be used? This is not mentioned in the reference paper, and may not be used, they may simply additively combine the same class signals.
 3. Should the data be normalized to zero mean and identity variance?
