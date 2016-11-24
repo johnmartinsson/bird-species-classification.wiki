@@ -17,3 +17,5 @@ The result of combining two sameclass signals can be seen below, where alpha=0.6
 | Augmented Signal |
 |---|
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/augmented_signal.png]]|
+
+The signal should also be further augmented by additively combine s_aug with three uniformly randomly chosen noise segments.
