@@ -22,6 +22,8 @@ In this [example of the process](http://i.imgur.com/a7DvGJB.png) we can see the 
 
 # Additively Combine Spectrograms
 
+__EDIT__: It makes more sense to do this in the time domain.
+
 In order for this to work we need to know that computation of spectrograms is distributive over addition. That is, is the following true?
 
 We know that DTF is distributive over addition. That is,
@@ -36,5 +38,4 @@ However, this needs to be more rigourous for a formal statement. We will confirm
 
 
 [Audio Visualizer Spectrogram](http://imgur.com/vRGr1ey)
-
 [Spectrogram with masks](http://imgur.com/vws8OW6)
