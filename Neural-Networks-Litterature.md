@@ -1,4 +1,4 @@
-# Relevant Literature when Studying Neural Networks
+# Literature for Studying Neural Networks
 
 This page contains relevant literature for studying neural networks, and in particular, convulutional neural nertworks.
 
