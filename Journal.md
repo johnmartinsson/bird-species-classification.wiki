@@ -18,6 +18,6 @@ I have gotten first hand experience with for loop bottlen necks, and simply by r
 __Daily take away__: Do not use iterative for loops
 
 __Do tomorrow__: 
-- [ ] Create a couple of preprocessing images and compare to Mario nips2013
-- [ ] Fix the scaling error in reshape_binary_mask
+- [x] Create a couple of preprocessing images and compare to Mario nips2013
+- [x] Fix the scaling error in reshape_binary_mask
 - [ ] Start with data augmentation
