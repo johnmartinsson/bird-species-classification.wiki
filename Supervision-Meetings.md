@@ -29,7 +29,7 @@ Print out [Deep Convolutional Neural Networks and Data Augmentation for Acoustic
 
 __Show__:
 
-1. Reproduced noise and signal masks.
+1. [Reproduced noise and signal masks](https://github.com/johnmartinsson/bird-species-classification/wiki/Preprocessing)
 2. Running on GPU reduces model fitting from 3-4 hours to 2-3 minutes.
 
 __Questions__:
