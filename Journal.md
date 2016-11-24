@@ -6,9 +6,9 @@ The next step is to write the relevant methods for loading, and choosing the ran
 
 - [ ] open channel to the compressed data set
 - [ ] load as many segments as possible (memory constraints), at random without replacement, from the compressed data set
-- [ ] randomly augment each segment with:
-  - [ ] three noise segments
-  - [ ] a same class signal segment
+- [x] randomly augment each segment with:
+  - [x] three noise segments
+  - [x] a same class signal segment
   - [ ] and time/frequency shift it
 - [ ] connect the augmented segments to the network model
 
