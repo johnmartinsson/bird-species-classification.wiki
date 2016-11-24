@@ -34,6 +34,6 @@ __Show__:
 
 __Questions__:
 
-1. How do we handle scaling errors in a good way?
-2. What is an [parametric equalizing](https://mauritz.gitbooks.io/bird-species-classifcation-using-neural-networks/content/data-augmentation.html) function, and how should it be used? This is not mentioned in the reference paper, and may not be used, they may simply additively combine the same class signals.
+1. What is an [parametric equalizing](https://mauritz.gitbooks.io/bird-species-classifcation-using-neural-networks/content/data-augmentation.html) function, and how should it be used? This is not mentioned in the reference paper, and may not be used, they may simply additively combine the same class signals.
+2. How should we load same class segments and combine them? What kind of "randomness" makes sense? Should they be stored to file? (for smaller data set this is not a problem, however, if the larger set gets augmented 5-10 times, the disk space used will increase from ~70GB to 350-700GB.
 3. Should the data be normalized to zero mean and identity variance?
