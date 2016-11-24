@@ -27,6 +27,8 @@ __Answers__:
 # Week 4
 Print out [Deep Convolutional Neural Networks and Data Augmentation for Acoustic Event Detection](https://arxiv.org/pdf/1604.07160v1.pdf)
 
+I have confirmed that the data augmentation is performed in the time domain. This was stated later in the paper, and I had overlooked it.
+
 __Show__:
 
 1. [Reproduced noise and signal masks](https://github.com/johnmartinsson/bird-species-classification/wiki/Preprocessing)
