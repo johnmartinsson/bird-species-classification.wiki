@@ -14,6 +14,13 @@ The __threshold__ is set to __3__ for signal extraction, and __2.5__ for noise e
 
 In this [example of the process](http://i.imgur.com/a7DvGJB.png) we can see the preprocessing done in the baseline which we are trying to reproduce (left), and the preprocessing done in our implementation (right).
 
+- [[images/nips4b_birds_trainfile001_1.png]]
+- [[images/nips4b_birds_trainfile001.png]]
+- [[images/nips4b_birds_trainfile002_1.png]]
+- [[images/nips4b_birds_trainfile002.png]]
+- [[images/nips4b_birds_trainfile003_1.png]]
+- [[images/nips4b_birds_trainfile003.png]]
+
 # Additively Combine Spectrograms
 
 In order for this to work we need to know that computation of spectrograms is distributive over addition. That is, is the following true?
