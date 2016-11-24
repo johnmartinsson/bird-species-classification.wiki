@@ -10,7 +10,7 @@ The next step is to write the relevant methods for loading, and choosing the ran
   - [ ] three noise segments
   - [ ] a same class signal segment
   - [ ] and time/frequency shift it
-- connect the augmented segments to the network model
+- [ ] connect the augmented segments to the network model
 
 # 2016-11-23
 
