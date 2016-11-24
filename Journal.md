@@ -1,3 +1,17 @@
+# 2016-11-24
+
+Discussed how to load data for augmentation, and whether it makes sense to normalize the data in the spectral domain to zero mean, and identity variance. The former should probably be done on the fly from a compressed data set file on disk. Where each epoch is loaded at random, and same class + noise augmented in real time.
+
+The next step is to write the relevant methods for loading, and choosing the random batches of data. And then augment them on the fly. The augmented files are then used as input to the CNN.
+
+- [ ] open channel to the compressed data set
+- [ ] load as many segments as possible (memory constraints), at random without replacement, from the compressed data set
+- [ ] randomly augment each segment with:
+  - [ ] three noise segments
+  - [ ] a same class signal segment
+  - [ ] and time/frequency shift it
+- connect the augmented segments to the network model
+
 # 2016-11-23
 
 - Added mask scaling
@@ -20,4 +34,4 @@ __Daily take away__: Do not use iterative for loops
 __Do tomorrow__: 
 - [x] Create a couple of preprocessing images and compare to Mario nips2013
 - [x] Fix the scaling error in reshape_binary_mask
-- [ ] Start with data augmentation
+- [x] Start with data augmentation
