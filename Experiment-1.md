@@ -3,6 +3,8 @@
 - [Test Set Predictions](#test-set-predictions)
 
 # Results
+
+```bash
 Mon, 28 Nov 2016 18:44:11 +0000
 mini-batch:  0 / 10
 Train on 1000 samples, validate on 433 samples
@@ -526,7 +528,7 @@ Epoch 25/25
 1000/1000 [==============================] - 11s - loss: 0.0990 - fbeta_score: 0.4881 - val_loss: 0.2124 - val_fbeta_score: 0.2262
 Mon, 28 Nov 2016 19:36:01 +0000
 The weights have been saved in: ./weights/2016_11_28_18:44:10_cuberun.h5
-
+```
 
 # Training Set Predictions
 | Predicted | Ground Truth |
