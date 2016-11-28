@@ -4,7 +4,7 @@ Implemented a data generator scheme which should be easy to use, which can be co
 
 Next steps:
 
-- [ ] compress data set and read from compressed files if needed
+- [x] compress data set and read from compressed files if needed
 - [ ] add time and pitch shift augmentation methods
 
 # 2016-11-25
