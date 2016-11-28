@@ -1,3 +1,16 @@
+# 2016-11-28
+
+The pipeline now reads compressed (gzip) files instead of raw .wav files. This reduces the space on disk for the data set by a factor of three. An augmentation method called time_shift_signal has been added which will simply split the signal in two at random, and place the second part before the first part. Everything seems to be running well on the GPU, and the memory usage is low and well maintained.
+
+After running a first experiment with 10 mini batches, each with 10 epochs of randomly chosen augmented data, the training loss seems to be slowly decreasing, however, the validation loss does not seem to be decreasing at all. This may be due to the very low number of mini-batches and epochs, and a longer training instance has been started to see if it will change the results. The training set consists of 5000 randomly chosen, and augmented signal segments, which each mini-batch drawn from at random.
+
+Next implementation:
+- [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
+
+Still not in the pipline:
+- [ ] pitch shift augmentation
+- [ ] median filtering in the mask calculations
+
 # 2016-11-25
 
 Implemented a data generator scheme which should be easy to use, which can be configured to return a set of augmented samples in mini-batches. The mini-baches can then be used to fit the model, for a couple of epochs, in small steps (every mini-batch is fit into memory). It seems to be working, and is running ok on the GPU.
