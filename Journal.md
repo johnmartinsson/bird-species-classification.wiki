@@ -4,10 +4,10 @@ The pipeline now reads compressed (gzip) files instead of raw .wav files. This r
 
 After running a first experiment with 10 mini batches, each with 10 epochs of randomly chosen augmented data, the training loss seems to be slowly decreasing, however, the validation loss does not seem to be decreasing at all. This may be due to the very low number of mini-batches and epochs, and a longer training instance has been started to see if it will change the results. The training set consists of 5000 randomly chosen, and augmented signal segments, which each mini-batch drawn from at random.
 
-Next implementation:
+__Next implementation__:
 - [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
 
-Still not in the pipline:
+__Still not in the pipline__:
 - [ ] pitch shift augmentation
 - [ ] median filtering in the mask calculations
 
