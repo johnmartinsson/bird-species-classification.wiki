@@ -2,7 +2,7 @@
 
 The pipeline now reads compressed (gzip) files instead of raw .wav files. This reduces the space on disk for the data set by a factor of three. An augmentation method called __time_shift_signal__ has been added which will simply split the signal in two at random, and place the second part before the first part. Everything seems to be running well on the GPU, and the memory usage is low and well maintained.
 
-After running a first experiment with 10 mini batches, each with 10 epochs of randomly chosen augmented data, where the training set consists of 5000 randomly chosen, and augmented signal segments, which each mini-batch drawn from at random. The training loss seems to be slowly decreasing (from __~0.25__ to __~0.20__). A slower convergence is what we want to achieve in hope of model that will generalize well. However, the validation loss does not seem to be decreasing at all. This may be due to the very low number of mini-batches and epochs. Therefore a longer training instance has been started to see if it will change the results. 
+After running a first experiment with 10 mini batches, each run for 10 epochs, where the training set consists of 5000 randomly chosen, and augmented signal segments, which each mini-batch drawn from at random. The training loss seems to be slowly decreasing (from __~0.25__ to __~0.20__). A slower convergence is what we want to achieve in hope of model that will generalize well. However, the validation loss does not seem to be decreasing at all. This may be due to the very low number of mini-batches and epochs. Therefore a longer training instance has been started to see if it will change the results. 
 
 __Next implementation__:
 - [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
