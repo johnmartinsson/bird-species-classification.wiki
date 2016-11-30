@@ -1,1 +1,1 @@
-- [Home](Home.md)
+[Home](https://github.com/johnmartinsson/bird-species-classification/wiki/Home)
