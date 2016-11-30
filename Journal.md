@@ -1,3 +1,14 @@
+# 2016-11-29
+
+Created a random subset of 20 species from the BirdCLEF2016 dataset. Used to test the methods on varying data sample lengths. The methods and training scheme seems to be working quite well on this subset, and what is needed to evaluate it now is a way of combining multiple predictions for one file into one prediction. What is also needed is a proper validation set.
+
+__Todo:__
+- [ ] split into validation set and training set
+- [ ] create an averaging multi-prediction method
+- [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
+- [ ] pitch shift augmentation
+- [ ] median filtering in the mask calculations
+
 # 2016-11-28
 
 The F-score metric was readily available in the Keras library. This measures a weighted average of the precision and recall of the predictions. The __accuracy__ metric has been changed to __fbeta_score__, and the __adadelta__ optimizer has been changed to __sgd__. The learning-rate, momentum, decay and Nesterov momentum need to be properly tuned.
