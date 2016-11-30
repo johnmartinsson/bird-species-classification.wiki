@@ -1,9 +1,13 @@
 # Experiment 2
 
+- [Training Results](#training-results)
+- [Prediction Results](#prediction-results)
+
 The dataset is a subset of 20 randomly chosen species from the BirdCLEF2016 dataset. The dataset is split into 1/3 validation (for each species), and 2/3 training.
 
 The loss function is categorical crossentropy, and the optimizer is adadelta. The metric is accuracy. This is treated as a single-label problem, where only the main/forground species is optimized for.
 
+# Training Results
 ```bash
 Wed, 30 Nov 2016 14:13:37 +0000
 mini-batch:  1 / 10
@@ -229,3 +233,5 @@ Epoch 10/10
 Wed, 30 Nov 2016 15:02:37 +0000
 The weights have been saved in: ./weights/2016_11_30_14:13:35_cuberun.h5
 ```
+
+# Prediction Results
