@@ -2,6 +2,7 @@
 - [Neural Networks Literature](https://github.com/johnmartinsson/bird-species-classification/wiki/Neural-Networks-Literature)
 - [Experiemnts](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiments)
   - [Experiemnt 1](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-1)
+  - [Experiemnt 2](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-2)
 - [Journal](https://github.com/johnmartinsson/bird-species-classification/wiki/Journal)
 - [Data Augmentation](https://github.com/johnmartinsson/bird-species-classification/wiki/Data-Augmentation)
 - [Examiner Comments](https://github.com/johnmartinsson/bird-species-classification/wiki/Examiner-Comments)
