@@ -235,9 +235,17 @@ The weights have been saved in: ./weights/2016_11_30_14:13:35_cuberun.h5
 ```
 
 # Prediction Results
-Using TensorFlow backend.
+
+- Top 1: 114
+- Top 2: 140
+- Top 3: 159
+- Top 4: 160
+- Top 5: 163
+
+Total predictions:  200
+
 | Predicted | Ground Truth |
-|-----------|--------------|
+|---|---|
 |  [ 2 18  3 11 14]  |  2  |
 |  [17  5 13 14 11]  |  17  |
 |  [18 11  4 12 14]  |  18  |
@@ -439,9 +447,3 @@ Using TensorFlow backend.
 |  [10  4 18  2  1]  |  10  |
 |  [ 5  1 17 13  8]  |  5  |
 
-Top 1: 114
-Top 2: 140
-Top 3: 159
-Top 4: 160
-Top 5: 163
-Total predictions:  200
