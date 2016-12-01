@@ -17,6 +17,17 @@ for (X_train, Y_train) in loader.mini_batch_generator(config):
     model.fit(X_train, Y_train, validation_data=(X_valid, Y_valid), config)
 ```
 
+```python
+{'augmentation_noise_filepaths': [
+   'datasets/birdClef2016Subset_preprocessed/train/noise/LIFECLEF2014_BIRDAMAZON_XC_WAV_RN9970_noise_chunk.wav.gz',
+   'datasets/birdClef2016Subset_preprocessed/train/noise/LIFECLEF2015_BIRDAMAZON_XC_WAV_RN28317_noise_chunk.wav.gz',
+   'datasets/birdClef2016Subset_preprocessed/train/noise/LIFECLEF2015_BIRDAMAZON_XC_WAV_RN18403_noise_chunk.wav.gz'
+   ],
+   'augmentation_signal_filepath': 'datasets/birdClef2016Subset_preprocessed/train/LIFECLEF2015_BIRDAMAZON_XC_WAV_RN18700_signal_chunk.wav.gz',
+  'labels': ['17'],
+  'signal_filepath': 'datasets/birdClef2016Subset_preprocessed/train/LIFECLEF2014_BIRDAMAZON_XC_WAV_RN7087_signal_chunk.wav.gz'}
+```
+
 __Show:__
 
 - [MLSP 2013 Results](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-1)
