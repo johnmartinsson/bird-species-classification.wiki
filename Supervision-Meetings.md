@@ -18,10 +18,12 @@ for (X_train, Y_train) in loader.mini_batch_generator(config):
 ```
 
 __Show:__
+
 - [MLSP 2013 Results](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-1)
 - [BirdClef2016 Results](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-2)
 
 __Questions:__
+
 1. At which level should I start the thesis? Acoustic Scene Classification, or should I review the state of the art literature of bird species classification using acoustics?
 2. It is clear that the authors of the reference paper has treated the data set as a single-instance single-label problem. I have extracted a random subset of of 20 species from the BirdClef2016 data set, which is the data set the authors tested their method on. I believe that it may be better to keep working with this data set instead of MLSP2013.
 3. The network seems to converge better when training on the amplitude spectrogram rather than the log amplitude spectrogram. What does this mean? Could it be that the input values are higher and that this makes the network converge faster?
