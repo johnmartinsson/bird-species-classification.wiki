@@ -2,6 +2,9 @@
 
 The methods used for preprocessing in this thesis follows [Mario Lasseck](http://www.animalsoundarchive.org/RefSys/Nips4b2013NotesAndSourceCode/WorkingNotes_Mario_NipsFormat.pdf), and [Elias Sprengel](http://ceur-ws.org/Vol-1609/16090547.pdf).
 
+1. [Compute Spectrogram](#compute-spectrogram)
+2. [Extract Noise and Signal](#extract-noise-and-signal-parts-of-spectrogram)
+
 # Compute Spectrogram
 
 The spectrogram is computed using a Han window of size 512, and an overlap of 75%.
