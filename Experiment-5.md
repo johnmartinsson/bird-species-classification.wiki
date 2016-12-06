@@ -1,6 +1,14 @@
 - [Commit](https://github.com/johnmartinsson/bird-species-classification/commit/626be2021b2170edb817235df09113ff85e8bcad)
 - [Results](https://raw.githubusercontent.com/johnmartinsson/bird-species-classification/master/experiments/experiment-5.log)
 
+- Top 1: 145
+- Top 2: 166
+- Top 3: 175
+- Top 4: 179
+- Top 5: 186
+
+Total predictions:  200
+
 | Predicted | Ground Truth |
 |-----------|--------------|
 |  [ 2 11 12 18 14]  |  2  |
@@ -203,9 +211,3 @@
 |  [13 11  2  8 12]  |  13  |
 |  [10  8  5 16 11]  |  10  |
 |  [ 5  8  1 17 10]  |  5  |
-Top 1: 145
-Top 2: 166
-Top 3: 175
-Top 4: 179
-Top 5: 186
-Total predictiosn:  200
