@@ -1,3 +1,5 @@
+Run on the pure apmlitude spectrogram input (not log). No augmentation at all. 
+
 - Top 1: 106
 - Top 2: 134
 - Top 3: 147
