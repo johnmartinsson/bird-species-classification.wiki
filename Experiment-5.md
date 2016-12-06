@@ -11,6 +11,10 @@ These are the averaged predictions for each file in the test set.
 - Top 4: 179
 - Top 5: 186
 
+__Mean Average Precision__:  0.768651267592
+
+__Area Under Curve__:  0.943421052632
+
 __Total predictions__:  200
 
 | Predicted | Ground Truth |
