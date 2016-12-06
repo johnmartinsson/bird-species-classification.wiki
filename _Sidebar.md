@@ -3,6 +3,7 @@
 - [Experiments](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiments)
   - [Experiment 1](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-1)
   - [Experiment 2](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-2)
+  - [Experiment 4](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-4)
   - [Experiment 5](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-5)
   - [Experiment 6](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-6)
 - [Journal](https://github.com/johnmartinsson/bird-species-classification/wiki/Journal)
