@@ -4,9 +4,9 @@
 - Top 4: 158
 - Top 5: 171
 
-Mean Average Precision:  0.597742172044
-Area Under Curve:  0.896315789474
-Total predictions:  200
+- Mean Average Precision:  0.597742172044
+- Area Under Curve:  0.896315789474
+- Total predictions:  200
 
 | Predicted | Ground Truth |
 |-----------|--------------|
