@@ -1,3 +1,5 @@
+The training sample are the amplitude spectrogram segments (not log).
+
 - [Commit](https://github.com/johnmartinsson/bird-species-classification/commit/626be2021b2170edb817235df09113ff85e8bcad)
 - [Results](https://raw.githubusercontent.com/johnmartinsson/bird-species-classification/master/experiments/experiment-5.log)
 
