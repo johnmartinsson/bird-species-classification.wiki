@@ -1,13 +1,15 @@
 - [Commit](https://github.com/johnmartinsson/bird-species-classification/commit/626be2021b2170edb817235df09113ff85e8bcad)
 - [Results](https://raw.githubusercontent.com/johnmartinsson/bird-species-classification/master/experiments/experiment-5.log)
 
+These are the averaged predictions for each file in the test set.
+
 - Top 1: 145
 - Top 2: 166
 - Top 3: 175
 - Top 4: 179
 - Top 5: 186
 
-Total predictions:  200
+__Total predictions__:  200
 
 | Predicted | Ground Truth |
 |-----------|--------------|
