@@ -14,7 +14,7 @@ __Todo:__
 The F-score metric was readily available in the Keras library. This measures a weighted average of the precision and recall of the predictions. The __accuracy__ metric has been changed to __fbeta_score__, and the __adadelta__ optimizer has been changed to __sgd__. The learning-rate, momentum, decay and Nesterov momentum need to be properly tuned.
 
 __Todo:__
-- [ ] tune SGD parameters
+- [x] tune SGD parameters
 
 # 2016-11-28
 
@@ -23,10 +23,10 @@ The pipeline now reads compressed (gzip) files instead of raw .wav files. This r
 After running a first experiment with 10 mini batches, each run for 10 epochs, where the training set consists of 5000 randomly chosen, and augmented signal segments, from which each mini-batch drawn at random. The training loss seems to be slowly decreasing (from __~0.25__ to __~0.20__). A slower convergence is what we want to achieve in hope of model that will generalize well. However, the validation loss does not seem to be decreasing at all. This may be due to the very low number of mini-batches and epochs. Therefore a longer training instance has been started to see if it will change the results. 
 
 __Next implementation__:
-- [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
+- [x] proper metric, e.g., Area Under Curve, or Mean Average Precision.
 
 __Still not in the pipline__:
-- [ ] pitch shift augmentation
+- [x] pitch shift augmentation
 - [ ] median filtering in the mask calculations
 
 # 2016-11-25
@@ -37,7 +37,7 @@ Next steps:
 
 - [x] compress data set and read from compressed files if needed
 - [x] add time augmentation
-- [ ] add pitch shift augmentation
+- [x] add pitch shift augmentation
 
 # 2016-11-25
 
@@ -58,7 +58,7 @@ The next step is to write the relevant methods for loading, and choosing the ran
 - [x] randomly augment each segment with:
   - [x] three noise segments
   - [x] a same class signal segment
-  - [ ] and time/frequency shift it
+  - [x] and time/frequency shift it
 - [x] connect the augmented segments to the network model
 
 # 2016-11-23
