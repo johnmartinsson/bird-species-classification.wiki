@@ -17,6 +17,7 @@ Evaluated the baseline with and without augmentation, and with and without log a
 - [Spectrogram Comparison](https://github.com/johnmartinsson/bird-species-classification/wiki/Preprocessing)
 
 __Questions:__
+
 1. Could the reason that the log amp spectrogram works so badly originate in the augmentation techniques? Two signals are mixed with a factor alhpa, then three noise signals are added with a dampening factor of 0.4. Should some sort of normalization be done here?
 
 # Week 5
