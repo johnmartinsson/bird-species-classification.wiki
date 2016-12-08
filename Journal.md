@@ -3,10 +3,10 @@
 Created a random subset of 20 species from the BirdCLEF2016 dataset. Used to test the methods on varying data sample lengths. The methods and training scheme seems to be working quite well on this subset, and what is needed to evaluate it now is a way of combining multiple predictions for one file into one prediction. What is also needed is a proper validation set.
 
 __Todo:__
-- [ ] split into validation set and training set
-- [ ] create an averaging multi-prediction method
-- [ ] proper metric, e.g., Area Under Curve, or Mean Average Precision.
-- [ ] pitch shift augmentation
+- [x] split into validation set and training set
+- [x] create an averaging multi-prediction method
+- [x] proper metric, e.g., Area Under Curve, or Mean Average Precision.
+- [x] pitch shift augmentation
 - [ ] median filtering in the mask calculations
 
 # 2016-11-28
