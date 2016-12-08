@@ -19,6 +19,7 @@ Evaluated the baseline with and without augmentation, and with and without log a
 __Questions:__
 
 1. Could the reason that the log amp spectrogram works so badly originate in the augmentation techniques? Two signals are mixed with a factor alhpa, then three noise signals are added with a dampening factor of 0.4. Should some sort of normalization be done here?
+2. Since values close to 0 become large negatives, maybe the network learns silence/noise and gets overfitted to silence/noise in the training set, making it useless in the validation set.
 
 # Week 5
 The [data augmentation](https://github.com/johnmartinsson/bird-species-classification/wiki/Data-Augmentation) is in place. A set of augmentation dictionaries is created by drawing a sample at random, then find another sample with the same class, at random, then three random noise samples are drawn. The dictionary is only an object which keeps track of the relative paths to the files. These augmentation dictionaries are then supplied in mini-batches to the training scheme, at which point they are actually loaded, and combined, meaning that we only keep the mini-batch in memory when it is used. The two same class samples are combined using a random weight alpha in [0, 1). The noise samples are added to the new sample with a dampening factor of 0.4. The mini-batch generator is configurable. It is possible to set how many augmentation samples should be created, how large each mini-batch should be, and how many mini-batches should be generated.
