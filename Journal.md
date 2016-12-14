@@ -1,4 +1,4 @@
-2016-12-14
+# 2016-12-14
 It may be more interesting to use the available meta-data for each sound class then to try the multiple-width frequency-delta (MWFD) data augmentation method. This method will diverge from using spectrograms as input, and instead use variations of the MFCCs of the audio wave as input.
 
 __Pros of MWFD:__
