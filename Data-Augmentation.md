@@ -14,7 +14,7 @@ where alpha is drawn at random from the uniform distribution [0, 1).
 |---|
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/LIFECLEF2014_BIRDAMAZON_XC_WAV_RN1955_seg_0_same_class_augmentation.png]]|
 
-Python implementation:
+### Python Implementation
 
 ```python
 def same_class_augmentation(wave, class_dir):
@@ -42,7 +42,7 @@ where noise_segs are three randomly chosen noise segments from the directory of 
 |---|
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/LIFECLEF2015_BIRDAMAZON_XC_WAV_RN29592_seg_6_noise_augmentation.png]]|
 
-Python implementation:
+### Python Implementation
 
 ```python
 def noise_augmentation(wave, noise_dir):
