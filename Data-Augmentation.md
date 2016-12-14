@@ -30,3 +30,32 @@ s_aug += (noise_seg * 0.4) for noise_seg in noise_segs
 ```
 
 where noise_segs are three randomly chosen noise segments from the directory of noise segments.
+
+## Time Shift Augmentation
+The time shift augmentation is a random shift of the signal by rolling the signal along the time axis. A wrap around shift.
+
+```python
+def time_shift_spectrogram(spectrogram):
+    """ Shift a spectrogram along the time axis in the spectral-domain at random
+    """
+    nb_cols = spectrogram.shape[1]
+    nb_shifts = np.random.randint(0, nb_cols)
+
+    return np.roll(spectrogram, nb_shifts, axis=1)
+```
+
+
+## Pitch Shift Augmentation
+The pitch shift augmentation is a random roll in the range +-5% around the frequency axis. A wrap-around shift to preserve all information.
+
+```python
+def pitch_shift_spectrogram(spectrogram):
+    """ Shift a spectrogram along the frequency axis in the spectral-domain at
+    random
+    """
+    nb_cols = spectrogram.shape[0]
+    max_shifts = nb_cols//20 # around 5% shift
+    nb_shifts = np.random.randint(-max_shifts, max_shifts)
+
+    return np.roll(spectrogram, nb_shifts, axis=0)
+```
