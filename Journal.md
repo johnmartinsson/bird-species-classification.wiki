@@ -1,3 +1,16 @@
+2016-12-14
+It may be more interesting to use the available meta-data for each sound class then to try the multiple-width frequency-delta (MWFD) data augmentation method. This method will diverge from using spectrograms as input, and instead use variations of the MFCCs of the audio wave as input.
+
+__Pros of MWFD:__
+
+- lower dimension
+- could make it easier to include meta-data
+
+__Cons of MWFD:__
+
+- very different from using spectrogram chunks, which could make it harder or less relevant to compare
+- MFCCs are designed for human sounds
+
 # 2016-12-14
 I have reimplementated the spectrogram calculations as specified by Elias Sprengel, and I have included a Residual Network model in the implementation. The data flow is now a modified version of Keras own ImageDataGenerator instead of a manual implementaion. The modified generator is called SoundDataGenerator, and supports same class, noise, time, and pitch augmentations.
 
