@@ -1,3 +1,38 @@
+# 2016-12-14
+I have reimplementated the spectrogram calculations as specified by Elias Sprengel, and I have included a Residual Network model in the implementation. The data flow is now a modified version of Keras own ImageDataGenerator instead of a manual implementaion. The modified generator is called SoundDataGenerator, and supports same class, noise, time, and pitch augmentations.
+
+Feedback from Elias Sprengel:
+> 1) Do you re-sample the files? I use 22050 frames.
+
+The files are now resampled to 22050 frames instead of 16000.
+
+> 2) Have you checked that your noise/signal segments are correct?
+
+The noise/signal extraction have been reimplemented as specified by Elias Sprengel in the paper, and the resultsing noise/signal waves have been confirmed to be very similar to the noise/signal extracted from the birdCLEF example shown in the paper by manual inspection of the resulting log amplitude spectrograms.
+
+| Noise and Signal Extraction |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/LIFECLEF2014_BIRDAMAZON_XC_WAV_RN3508_noise_signal.png]]|
+
+> 3) The data-augmentation is applied every time I get a new sample for
+> the network. That means I could show sample1-signal + sample5-signal +
+> sample10-noise + sample12-noise + sample28-noise in the first epoch and
+> in the second epoch use sample1-signal + sample3-signal + sample8-noise
+> + sample12-noise + sample14-noise.
+
+The new data flow now lets samples flow from directory with each class in its own subdir. Each sample is loaded, and then randomly augmented with another sample from the same subdir (class dir), as well as with three samples from the noise dir. This means that every time the network is shown a new sample it should reflect this feedback from Elias.
+
+> 4) Technically I compute the stft then store the complex-valued matrix.
+> I split that matrix into chunks and store that as samples. I then
+> combine the samples (complex values) to get my augmented sample. Then,
+> just before I pass it to the neural network, I call np.log(np.abs(x) **
+> 2) to get rid of the complex values (only magnitude) and to take the
+> logarithm. (log-e instead of your log-10).
+
+The specgrograms are now computed using an STFT and they are split into segments which are stored in their respective class dir. However, the samples are combined in the time-domain rather than using the complex values of the STFT. When passed to the network the complex spectrogram is computed, and then we call np.log(np.abs(X) ** 2) on the compex spectrogram segment before passing it to the network. Now using log-e rather than log-10.
+
+However, the MAP still seems to get higher when training on amplitude spectrograms, rather than log amplitude spectrograms. 
+
 # 2016-11-29
 
 Created a random subset of 20 species from the BirdCLEF2016 dataset. Used to test the methods on varying data sample lengths. The methods and training scheme seems to be working quite well on this subset, and what is needed to evaluate it now is a way of combining multiple predictions for one file into one prediction. What is also needed is a proper validation set.
