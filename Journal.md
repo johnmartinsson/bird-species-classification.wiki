@@ -9,6 +9,7 @@ __Pros of MWFD:__
 __Cons of MWFD:__
 
 - very different from using spectrogram chunks, which could make it harder or less relevant to compare
+- could take alot of extra time to implement
 - MFCCs are designed for human sounds
 
 # 2016-12-14
