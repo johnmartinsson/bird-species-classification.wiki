@@ -12,21 +12,17 @@ The result of combining two sameclass signals can be seen below, where alpha=0.6
 
 | Signal 1 | Signal 2 |
 | --- | --- |
-|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/signal_1.png]]|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/signal_2.png]]|
+|need new image|
 
 | Augmented Signal |
 |---|
-|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/augmented_signal.png]]|
-
-Log of Amplitude Spectrogram:
-
-| Signal 1 | Signal 2 |
-| --- | --- |
-|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/signal_1_2.png]]|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/signal_2_2.png]]|
-
-| Augmented Signal |
-|---|
-|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/augmented_signal_2.png]]|
-
+|[[need new image]]|
 
 The signal should also be further augmented by additively combine s_aug with three uniformly randomly chosen noise segments.
+
+## Noise Augmentation
+Noise augmentation is simply an addition of a random noise segment on top of the augmented signal with a dampening factor of 0.4.
+
+```python
+s_aug += (noise_seg * 0.4) for noise_seg in noise_segs
+```
