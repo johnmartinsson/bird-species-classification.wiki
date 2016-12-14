@@ -31,7 +31,9 @@ The new data flow now lets samples flow from directory with each class in its ow
 
 The specgrograms are now computed using an STFT and they are split into segments which are stored in their respective class dir. However, the samples are combined in the time-domain rather than using the complex values of the STFT. When passed to the network the complex spectrogram is computed, and then we call np.log(np.abs(X) ** 2) on the compex spectrogram segment before passing it to the network. Now using log-e rather than log-10.
 
-However, the MAP still seems to get higher when training on amplitude spectrograms, rather than log amplitude spectrograms. 
+However, the MAP still seems to get higher when training on amplitude spectrograms, rather than log amplitude spectrograms.
+
+__Further testing is warranted.__
 
 # 2016-11-29
 
