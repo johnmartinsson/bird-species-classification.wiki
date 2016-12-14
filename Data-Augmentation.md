@@ -10,17 +10,9 @@ s_aug = alpha * s1 + (1-alpha) * s2
 
 where alpha is drawn at random from the uniform distribution [0, 1).
 
-The result of combining two sameclass signals can be seen below, where alpha=0.6.
-
-| Signal 1 | Signal 2 |
-| --- | --- |
-|need new image|
-
-| Augmented Signal |
+| Same Class Augmentation |
 |---|
-|[[need new image]]|
-
-The signal should also be further augmented by additively combine s_aug with three uniformly randomly chosen noise segments.
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/LIFECLEF2014_BIRDAMAZON_XC_WAV_RN1955_seg_0_same_class_augmentation.png]]|
 
 ```python
 def same_class_augmentation(wave, class_dir):
@@ -43,6 +35,10 @@ s_aug += (noise_seg * 0.4) for noise_seg in noise_segs
 ```
 
 where noise_segs are three randomly chosen noise segments from the directory of noise segments.
+
+| Noise Augmentation |
+|---|
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/LIFECLEF2015_BIRDAMAZON_XC_WAV_RN29592_seg_6_noise_augmentation.png]]|
 
 ```python
 def noise_augmentation(wave, noise_dir):
