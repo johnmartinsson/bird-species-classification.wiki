@@ -17,8 +17,8 @@ This page contains some notes, and questions for the weekly meetings.
 The CubeRun model seems to converge quite quickly, and keeps an validation accuracy of around 0.7 after 100 epochs. The Resnet model does not seem to have converged after 60 epochs, and could use more training.
 
 __Time:__
-- CubeRun: 60s/epoch
-- Resnet: 240s/epoch
+- CubeRun (5 conv layers): 60s/epoch
+- Resnet (18 conv layers): 240s/epoch
 
 | CubeRun 240 Epochs on Amplitude Spectrogram (best: 0.74) |
 | --- |
