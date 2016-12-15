@@ -24,9 +24,15 @@ __Time:__
 | --- |
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_240_epochs_amp_spec.png]]|
 
+| CubeRun 240 Epochs on Log Amplitude Spectrogram |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_60_epochs_log_amp_spec.png]]|
+
+
 | Resnet 60 Epochs on Log Amplitude Spectrogram (best: 0.6) |
 | --- |
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_resnet_60_epochs.png]]|
+
 
 # Week 6
 Evaluated the baseline with and without augmentation, and with and without log amplitude spectrogram. The best performing setting is without log amplitude spectrogram and with augmentation.
