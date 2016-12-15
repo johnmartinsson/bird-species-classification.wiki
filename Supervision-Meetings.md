@@ -7,6 +7,21 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 5](#week-5)
 * [Week 6](#week-6)
 
+# Week 7
+
+- Contacted Elias Sprengel and used his (feedback)[https://github.com/johnmartinsson/bird-species-classification
+/wiki/Journal#2016-12-14].
+- Evaluated the CubeRun model again, but it still performs much better when trained on amplitude spectrograms.
+- Trained a deep residual network model.
+
+| CubeRun 240 Epochs on Amplitude Spectrogram (best: 0.74) |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_240_epochs_amp_spec.png]]|
+
+| Resnet 60 Epochs on Log Amplitude Spectrogram (best: 0.6) |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_resnet_60_epochs.png]]|
+
 # Week 6
 Evaluated the baseline with and without augmentation, and with and without log amplitude spectrogram. The best performing setting is without log amplitude spectrogram and with augmentation.
 
