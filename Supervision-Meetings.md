@@ -9,8 +9,8 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 7
 
-- Contacted Elias Sprengel and used his (feedback)[https://github.com/johnmartinsson/bird-species-classification
-/wiki/Journal#2016-12-14].
+- Contacted Elias Sprengel and used his [feedback](https://github.com/johnmartinsson/bird-species-classification
+/wiki/Journal#2016-12-14).
 - Evaluated the CubeRun model again, but it still performs much better when trained on amplitude spectrograms.
 - Trained a deep residual network model.
 
