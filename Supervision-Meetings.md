@@ -14,6 +14,12 @@ This page contains some notes, and questions for the weekly meetings.
 - Evaluated the CubeRun model again, but it still performs much better when trained on amplitude spectrograms.
 - Trained a deep residual network model.
 
+The CubeRun model seems to converge quite quickly, and keeps an validation accuracy of around 0.7 after 100 epochs. The Resnet model does not seem to have converged after 60 epochs, and could use more training.
+
+__Time:__
+- CubeRun: 60s/epoch
+- Resnet: 240s/epoch
+
 | CubeRun 240 Epochs on Amplitude Spectrogram (best: 0.74) |
 | --- |
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_240_epochs_amp_spec.png]]|
