@@ -14,7 +14,7 @@ This page contains some notes, and questions for the weekly meetings.
 - Evaluated the CubeRun model again, but it still performs much better when trained on amplitude spectrograms.
 - Trained a deep residual network model.
 
-The CubeRun model seems to converge quite quickly, and keeps an validation accuracy of around 0.7 after 100 epochs. The Resnet model does not seem to have converged after 60 epochs, and could use more training.
+The CubeRun model seems to converge quite quickly, and keeps an validation accuracy of around 0.7 after 100 epochs. The Resnet model does not seem to have converged after 60 epochs, and could use more training. Neither of these accuracy scores are the mean over a whole file, but rather the accuracy for all segments of all files. The results are expected to improve when taking the mean over a file. Last time an accuracy of 0.57 for the CubeRun model over the segments in the validation set increased to an accuracy of 0.76 over the mean of the segments for each file.
 
 __Time:__
 - CubeRun (5 conv layers): 60s/epoch
