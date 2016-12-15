@@ -24,6 +24,17 @@ __Time:__
 | --- |
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_240_epochs_amp_spec.png]]|
 
+- Top 1: 100
+- Top 2: 105
+- Top 3: 113
+- Top 4: 114
+- Top 5: 116
+
+Mean Average Precision:  0.846718206657
+Area Under Curve:  0.966350301984
+Total predictions:  122
+
+
 | CubeRun 240 Epochs on Log Amplitude Spectrogram |
 | --- |
 |[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/train_cuberun_60_epochs_log_amp_spec.png]]|
