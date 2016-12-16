@@ -27,4 +27,12 @@ The log amplitude spectrogram and the spectrogram from the original paper are ve
 
 The noise and signal parts of a spectrogram are extracted by computing a binary image representation of the spectrogram. The the binary image will have value zero at cell (i, j) if the value of the spectrogram at cell (i, j) is __threshold__ times larger than the i:th row median and the j:th column median of the spectrogam. We then continue to process the binary image with a couple of image filtering techniques.
 
-The __threshold__ is set to __3__ for signal extraction, and __2.5__ for noise extraction. The difference with the noise extraction is that the resulting mask is inverted at the end. This means that there could be parts (2.5-3) which are not marked as either noise or signal, this is to remove parts of the signal that is considered to have no useful information to the network.
+The __threshold__ is set to __3__ for signal extraction, and __2.5__ for noise extraction. The difference with the noise extraction is that the resulting mask is inverted at the end. This means that there could be parts (2.5-3) which are not marked as either noise or signal, this is to remove parts of the signal that is considered to have no useful information to the network. The noise mask is inverted.
+
+The binary image is further processed by:
+
+- erosion, and dilation (4 by 4 kernels)
+- mask by checking if each column contain at least one cell marked as one
+- scale mask to signal length
+
+The mask is used to extract the signal/noise.
