@@ -1,3 +1,8 @@
+# 2016-12-16
+The python library __librosa__ seems to contain a lot of useful functions which could be used in the project. Not the least __mfcc_, __delta__, and __delta-delta__ methods.
+
+Looking at other networks models such as __inception_v3__ and __xception__ it seems that BN is used after Conv layers. Maybe this could be part of what is causing the problem.
+
 # 2016-12-15
 Making the noise segments a class, and train the network also on noise may be a good way of improving accuracy. In that way segments that are classified as noise could be considered to not contribute to the mean of the predictions over a file, which could make it easier for the network to predict the true sound class. It would also allow the network to predict sound files where noise have not been removed as a preprocess.
 
