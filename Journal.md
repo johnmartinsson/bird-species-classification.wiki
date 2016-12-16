@@ -1,5 +1,5 @@
 # 2016-12-16
-The python library __librosa__ seems to contain a lot of useful functions which could be used in the project. Not the least __mfcc_, __delta__, and __delta-delta__ methods.
+The python library __librosa__ seems to contain a lot of useful functions which could be used in the project. Not the least __mfcc__, __delta__, and __delta-delta__ methods.
 
 Looking at other networks models such as __inception_v3__ and __xception__ it seems that BN is used after Conv layers. Maybe this could be part of what is causing the problem.
 
