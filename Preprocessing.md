@@ -19,7 +19,7 @@ The spectrogram is computed using a Han window of size 512, and an overlap of 75
 
 The log amplitude spectrogram and the spectrogram from the original paper are very similar. However, there seems to be some discrepancy in the higher frequencies (observe that the authors spectrogram is reversed). Part of the signal structure seems to be lost. This is because I have resampled my signals to 16000Hz, and the authors have probably resampled their signals to 22050Hz. At least that is my best guess (it is not explicitly stated in the paper), since this is the sample frequency used in a paper they reference. And I have tested this empirically which yields even more similar spectrograms.
 
-# Extract Noise and Signal Parts of Spectrogramh
+# Extract Noise and Signal Parts of Spectrogram
 
 | Noise and Signal Extraction |
 | --- |
