@@ -11,3 +11,5 @@
 - [Examiner Comments](https://github.com/johnmartinsson/bird-species-classification/wiki/Examiner-Comments)
 - [Preprocessing](https://github.com/johnmartinsson/bird-species-classification/wiki/Preprocessing)
 - [Supervision Meetings](https://github.com/johnmartinsson/bird-species-classification/wiki/Supervision-Meetings)
+- [Models]()
+  - [CubeRun](https://github.com/johnmartinsson/bird-species-classification/wiki/CubeRun-Model)
