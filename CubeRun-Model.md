@@ -19,66 +19,51 @@ def CubeRun(nb_classes, input_shape):
         A Keras model instance
     """
 
-    # adapt input shape to the used backend
-    #(image_rows, image_cols) = input_shape
-    #if K.image_dim_ordering() == 'th':
-    #    input_shape=(1, image_rows, image_cols)
-    #else:
-    #    input_shape=(image_rows, image_cols, 1)
-
     img_input = Input(shape=input_shape)
-
-    # adapt batch normalization axis to the used backend
-    #if K.image_dim_ordering() == 'th':
-    #    bn_axis = 1
-    #else:
     bn_axis = 3
 
     # x = Dropout(0.2)(img_input)
+    x = BatchNormalization(axis=bn_axis, name='bn_conv1')(img_input)
 
     # conv (64 5x5 kernels, stride size 1x2)
     x = Convolution2D(64, 5, 5, subsample=(1, 2), activation='relu',
-                      init="he_normal", border_mode="same", name='conv_1')(img_input)
-    x = BatchNormalization(axis=bn_axis, name='bn_conv1')(x)
+                      init="he_normal", border_mode="same", name='conv_1')(x)
     # max pooling (2x2 kernels, stride size 2x2)
     x = MaxPooling2D(pool_size=(2, 2), strides=(2, 2))(x)
 
+    # batch normalization
+    x = BatchNormalization(axis=bn_axis, name='bn_conv2')(x)
     # conv (64 5x5 kernels, stride size 1x1)
     x = Convolution2D(64, 5, 5, subsample=(1, 1), activation='relu',
                       init="he_normal", border_mode="same", name='conv2')(x)
-    # batch normalization
-    x = BatchNormalization(axis=bn_axis, name='bn_conv2')(x)
     # max pooling (2x2 kernels, stride size 2x2)
     x = MaxPooling2D(pool_size=(2, 2), strides=(2, 2))(x)
-
-    # conv (128 5x5 kernels, stride size 1x1)
-    x = Convolution2D(128, 5, 5, subsample=(1, 1), activation='relu',
-                      init="he_normal", border_mode="same", name='conv3')(x)
 
     # batch normalization
     x = BatchNormalization(axis=bn_axis, name='bn_conv3')(x)
+    # conv (128 5x5 kernels, stride size 1x1)
+    x = Convolution2D(128, 5, 5, subsample=(1, 1), activation='relu',
+                      init="he_normal", border_mode="same", name='conv3')(x)
     # max pooling (2x2 kernels, stride size 2x2)
     x = MaxPooling2D(pool_size=(2, 2), strides=(2, 2))(x)
-
-    # conv (256 5x5 kernels, stride size 1x1)
-    x = Convolution2D(256, 5, 5, subsample=(1, 1), activation='relu',
-                      init="he_normal", border_mode="same", name='conv4')(x)
 
     # batch normalization
     x = BatchNormalization(axis=bn_axis, name='bn_conv4')(x)
+    # conv (256 5x5 kernels, stride size 1x1)
+    x = Convolution2D(256, 5, 5, subsample=(1, 1), activation='relu',
+                      init="he_normal", border_mode="same", name='conv4')(x)
     # max pooling (2x2 kernels, stride size 2x2)
     x = MaxPooling2D(pool_size=(2, 2), strides=(2, 2))(x)
-
-    # conv (256 3x3 kernels, stride size 1x1)
-    x = Convolution2D(256, 3, 3, subsample=(1, 1), activation='relu',
-                      init="he_normal", border_mode="same", name='conv5')(x)
 
     # batch normalization
     x = BatchNormalization(axis=bn_axis, name='bn_conv5')(x)
+    # conv (256 3x3 kernels, stride size 1x1)
+    x = Convolution2D(256, 3, 3, subsample=(1, 1), activation='relu',
+                      init="he_normal", border_mode="same", name='conv5')(x)
     # max pooling (2x2 kernels, stride size 2x2)
     x = MaxPooling2D(pool_size=(2, 2), strides=(2, 2))(x)
 
-    #x = BatchNormalization(axis=bn_axis, name='bn_dense')(x)
+    x = BatchNormalization(axis=bn_axis, name='bn_dense')(x)
     # flatten 3D feature maps to 1D feature vectors
     x = Flatten(name='flatten')(x)
 
@@ -98,43 +83,47 @@ def CubeRun(nb_classes, input_shape):
 # Model Summary
 
 ```
+In [2]: cuberun = CubeRun(20, (256, 512, 1))
+
 In [3]: cuberun.summary()
 ____________________________________________________________________________________________________
 Layer (type)                     Output Shape          Param #     Connected to                     
 ====================================================================================================
 input_1 (InputLayer)             (None, 256, 512, 1)   0                                            
 ____________________________________________________________________________________________________
-conv_1 (Convolution2D)           (None, 256, 256, 64)  1664        input_1[0][0]                    
+bn_conv1 (BatchNormalization)    (None, 256, 512, 1)   2           input_1[0][0]                    
 ____________________________________________________________________________________________________
-bn_conv1 (BatchNormalization)    (None, 256, 256, 64)  128         conv_1[0][0]                     
+conv_1 (Convolution2D)           (None, 256, 256, 64)  1664        bn_conv1[0][0]                   
 ____________________________________________________________________________________________________
-maxpooling2d_1 (MaxPooling2D)    (None, 128, 128, 64)  0           bn_conv1[0][0]                   
+maxpooling2d_1 (MaxPooling2D)    (None, 128, 128, 64)  0           conv_1[0][0]                     
 ____________________________________________________________________________________________________
-conv2 (Convolution2D)            (None, 128, 128, 64)  102464      maxpooling2d_1[0][0]             
+bn_conv2 (BatchNormalization)    (None, 128, 128, 64)  128         maxpooling2d_1[0][0]             
 ____________________________________________________________________________________________________
-bn_conv2 (BatchNormalization)    (None, 128, 128, 64)  128         conv2[0][0]                      
+conv2 (Convolution2D)            (None, 128, 128, 64)  102464      bn_conv2[0][0]                   
 ____________________________________________________________________________________________________
-maxpooling2d_2 (MaxPooling2D)    (None, 64, 64, 64)    0           bn_conv2[0][0]                   
+maxpooling2d_2 (MaxPooling2D)    (None, 64, 64, 64)    0           conv2[0][0]                      
 ____________________________________________________________________________________________________
-conv3 (Convolution2D)            (None, 64, 64, 128)   204928      maxpooling2d_2[0][0]             
+bn_conv3 (BatchNormalization)    (None, 64, 64, 64)    128         maxpooling2d_2[0][0]             
 ____________________________________________________________________________________________________
-bn_conv3 (BatchNormalization)    (None, 64, 64, 128)   256         conv3[0][0]                      
+conv3 (Convolution2D)            (None, 64, 64, 128)   204928      bn_conv3[0][0]                   
 ____________________________________________________________________________________________________
-maxpooling2d_3 (MaxPooling2D)    (None, 32, 32, 128)   0           bn_conv3[0][0]                   
+maxpooling2d_3 (MaxPooling2D)    (None, 32, 32, 128)   0           conv3[0][0]                      
 ____________________________________________________________________________________________________
-conv4 (Convolution2D)            (None, 32, 32, 256)   819456      maxpooling2d_3[0][0]             
+bn_conv4 (BatchNormalization)    (None, 32, 32, 128)   256         maxpooling2d_3[0][0]             
 ____________________________________________________________________________________________________
-bn_conv4 (BatchNormalization)    (None, 32, 32, 256)   512         conv4[0][0]                      
+conv4 (Convolution2D)            (None, 32, 32, 256)   819456      bn_conv4[0][0]                   
 ____________________________________________________________________________________________________
-maxpooling2d_4 (MaxPooling2D)    (None, 16, 16, 256)   0           bn_conv4[0][0]                   
+maxpooling2d_4 (MaxPooling2D)    (None, 16, 16, 256)   0           conv4[0][0]                      
 ____________________________________________________________________________________________________
-conv5 (Convolution2D)            (None, 16, 16, 256)   590080      maxpooling2d_4[0][0]             
+bn_conv5 (BatchNormalization)    (None, 16, 16, 256)   512         maxpooling2d_4[0][0]             
 ____________________________________________________________________________________________________
-bn_conv5 (BatchNormalization)    (None, 16, 16, 256)   512         conv5[0][0]                      
+conv5 (Convolution2D)            (None, 16, 16, 256)   590080      bn_conv5[0][0]                   
 ____________________________________________________________________________________________________
-maxpooling2d_5 (MaxPooling2D)    (None, 8, 8, 256)     0           bn_conv5[0][0]                   
+maxpooling2d_5 (MaxPooling2D)    (None, 8, 8, 256)     0           conv5[0][0]                      
 ____________________________________________________________________________________________________
-flatten (Flatten)                (None, 16384)         0           maxpooling2d_5[0][0]             
+bn_dense (BatchNormalization)    (None, 8, 8, 256)     512         maxpooling2d_5[0][0]             
+____________________________________________________________________________________________________
+flatten (Flatten)                (None, 16384)         0           bn_dense[0][0]                   
 ____________________________________________________________________________________________________
 dropout_1 (Dropout)              (None, 16384)         0           flatten[0][0]                    
 ____________________________________________________________________________________________________
@@ -144,6 +133,6 @@ dropout_2 (Dropout)              (None, 1024)          0           dense[0][0]
 ____________________________________________________________________________________________________
 softmax (Dense)                  (None, 20)            20500       dropout_2[0][0]                  
 ====================================================================================================
-Total params: 18518868
+Total params: 18518870
 ____________________________________________________________________________________________________
 ```
