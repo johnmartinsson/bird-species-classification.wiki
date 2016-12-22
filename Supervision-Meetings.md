@@ -6,6 +6,39 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 4](#week-4)
 * [Week 5](#week-5)
 * [Week 6](#week-6)
+* [Week 7](#week-7)
+* [Week 8](#week-8)
+
+# Week 8
+
+It seems that the combinatino of dropout followed by a batch normalization on the input layer is what is causing the bad results. Without dropout the CubeRun model reaches a mAP of around 0.84. With dropout it is no good at all.
+
+I have found a great library called __librosa__ where there are a lot of feature extraction methods available. The current implementation now uses librosa.stft to compute the spectrograms. There are available methods for computing MFCCs as well as deltas for the MFCCs in librosa. Meaning that it should be no problem to implement the Multiple-Width Frequency-Delta data augmentation. It may also be interesting to play around with the tempogram of the signal.
+
+
+## CubeRun
+
+| Without dropout |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_19_13:10:33_cuberun.png]]|
+
+This model reaches a mAP of 0.84
+
+| Without batch normalization |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_17_01:51:48_cuberun.png]]|
+
+| With dropout and batch normalization|
+| --- |
+|https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_17_14:42:03_cuberun.png|
+
+## Resnet
+
+The much deeper residual network seems to perform well, and reaches a mAP of around 0.86.
+
+| 34 layer Resnet |
+| --- |
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_20_16:47:03_resnet.png]]|
 
 # Week 7
 
