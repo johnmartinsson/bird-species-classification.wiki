@@ -13,7 +13,7 @@ This page contains some notes, and questions for the weekly meetings.
 
 It seems that the combinatino of dropout followed by a batch normalization on the input layer is what is causing the bad results. Without dropout the CubeRun model reaches a mAP of around 0.84. With dropout it is no good at all.
 
-I have found a great library called __librosa__ where there are a lot of feature extraction methods available. The current implementation now uses librosa.stft to compute the spectrograms. There are available methods for computing MFCCs as well as deltas for the MFCCs in librosa. Meaning that it should be no problem to implement the Multiple-Width Frequency-Delta data augmentation. It may also be interesting to play around with the tempogram of the signal.
+I have found a great library called __librosa__ where there are a lot of feature extraction methods available. The current implementation now uses librosa.stft to compute the spectrograms. There are available methods for computing MFCCs as well as deltas for the MFCCs in librosa. Meaning that it should be no problem to implement the Multiple-Width Frequency-Delta data augmentation. It may also be interesting to play around with the the __rythmic__ representations such as tempograms which are available in the library.
 
 Since most popular models (VGG16, VGG19, xception, inception_v3), are readily available in the Keras library, it may be of interest to test all of them, and see if any other model performs well in this problem domain, and it would make the study more comprenehsive.
 
