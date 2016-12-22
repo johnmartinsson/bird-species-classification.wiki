@@ -30,7 +30,7 @@ This model reaches a mAP of 0.84
 
 | With dropout and batch normalization|
 | --- |
-|https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_17_14:42:03_cuberun.png|
+|[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2016_12_17_14:42:03_cuberun.png]]|
 
 ## Resnet
 
