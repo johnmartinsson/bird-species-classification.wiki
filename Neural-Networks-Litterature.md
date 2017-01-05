@@ -12,5 +12,9 @@ The stanford courses have some really good material:
 - [Convolutional Neural Networks](http://cs231n.github.io/convolutional-networks/)
 - [Transfer Learning](http://cs231n.github.io/transfer-learning/)
 
+Mathematical Approach
+
+- [Manifolds and Topology](http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/)
+
 ## Academic Papers
 LeCun have written a great paper/tutorial on [tricks of the trade](http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf)
