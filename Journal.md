@@ -1,3 +1,6 @@
+# 2016-01-06
+The large data set has now been preprocessed and uploaded to the TitanX PC. There is a performance problem with the noise segments. The amount of noise segments become quite large for the large dataset (~150000 segments), and browsing this directory takes unnec time.
+
 # 2016-12-16
 The python library __librosa__ seems to contain a lot of useful functions which could be used in the project. Not the least __mfcc__, __delta__, and __delta-delta__ methods.
 
