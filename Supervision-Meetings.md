@@ -10,10 +10,6 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 8](#week-8)
 * [Week 9](#week-9)
 
-## Training History
-
-[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_11_01:15:36_cuberun.png]]
-
 # Week 9
 
 The baseline model has been evaluated on the large (~25000 file) data set. The results are close to what would be expected according to the paper, if not a bit better.
@@ -27,6 +23,14 @@ The baseline model has been evaluated on the large (~25000 file) data set. The r
 - Area Under Curve:  0.974919928416
 - Total predictions:  3657
 
+## Training History
+
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_11_01:15:36_cuberun.png]]
+
+## Discusss
+
+- What are the next steps? Multiple-Width Frequency-Delta Data Augmentation? Maybe try out using a tempogram as a data augmentatino technique?
+- Next week is week 10, meaning that we should schedule a half-time presentation late next week, or possibly the week after that.
 
 # Week 8
 
