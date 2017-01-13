@@ -8,6 +8,21 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 6](#week-6)
 * [Week 7](#week-7)
 * [Week 8](#week-8)
+* [Week 9](#week-9)
+
+# Week 9
+
+The baseline model has been evaluated on the large (~25000 file) data set. The results are close to what would be expected according to the paper, if not a bit better.
+
+- Top 1: 2246
+- Top 2: 2561
+- Top 3: 2707
+- Top 4: 2806
+- Top 5: 2862
+- Mean Average Precision:  0.653409677675
+- Area Under Curve:  0.974919928416
+- Total predictions:  3657
+
 
 # Week 8
 
