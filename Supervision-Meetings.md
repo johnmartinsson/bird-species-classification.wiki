@@ -36,7 +36,7 @@ ResNet MFCC with data augmentation, and MWFD
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/mfcc_resized.png]]
 
 256x512 Log Spectrogram (reference)
-[[[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/logspectrogram.png]]
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/logspectrogram.png]]
 
 # Week 9
 
