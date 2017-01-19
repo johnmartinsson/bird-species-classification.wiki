@@ -13,11 +13,13 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 10
 
+## Discussion
 - [ ] Discuss MFCC features
 - [ ] Discuss resizing
 - [ ] Discuss data fusion (elevation)
 - [ ] Discuss evaluation (top 10, median 10, bottom 10) (validation data may be to sparse for a fair comparison)
 
+## Results
 CubeRun MFCC without any augmentation at all (resized from 128x130 to 256x256).
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_15:39:28_cuberun.png]]
 
