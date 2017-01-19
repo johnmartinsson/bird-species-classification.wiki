@@ -14,7 +14,7 @@ This page contains some notes, and questions for the weekly meetings.
 # Week 10
 
 ## Discussion
-The training data for each sound class is very uneven
+The training data for each sound class is very uneven, it could make sense to weigh the samples, or at the very least see how this correlates to classification accuracy.
 
 | Top 10 | Bot 10 |
 | --- | --- |
