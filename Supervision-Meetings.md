@@ -9,6 +9,25 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 7](#week-7)
 * [Week 8](#week-8)
 * [Week 9](#week-9)
+* [Week 10](#week-10)
+
+# Week 10
+
+CubeRun MFCC without any augmentation at all (resized from 128x130 to 256x256).
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_15:39:28_cuberun.png]]
+
+CubeRun MFCC with data augmentation (noise/same class/time shift/pitch shift)
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_15:39:28_cuberun.png]]
+
+CubeRun MFCC with data augmentation, and Multiple-Width Frequency-Delta Data Augmentation
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_19:00:18_cuberun.png]]
+
+CubeRun Spectrogram with data augmentation
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_18_13:12:36_cuberun.png]]
+
+ResNet MFCC with data augmentation, and MWFD
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_18_13:12:41_resnet_18.png]]
+
 
 # Week 9
 
