@@ -17,7 +17,7 @@ CubeRun MFCC without any augmentation at all (resized from 128x130 to 256x256).
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_15:39:28_cuberun.png]]
 
 CubeRun MFCC with data augmentation (noise/same class/time shift/pitch shift)
-[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_15:39:28_cuberun.png]]
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_16:33:16_cuberun.png]]
 
 CubeRun MFCC with data augmentation, and Multiple-Width Frequency-Delta Data Augmentation
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_17_19:00:18_cuberun.png]]
