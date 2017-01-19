@@ -14,6 +14,21 @@ This page contains some notes, and questions for the weekly meetings.
 # Week 10
 
 ## Discussion
+The training data for each sound class is very uneven
+
+| Top 10 | Bot 10 |
+| --- | --- |
+| leucophrys 212 | gymnops 9 |
+| flaveola 190 | pretrei 9 |
+| gujanensis 141 | melanoleucus 9 |
+| viridis 138 | candei 9 |
+| albicollis 135 | bolivianus 9 |
+| rufus 119 | novacapitalis 9 |
+| ruficauda 119 | gyrola 9 | 
+| capensis 118 | squamigera 9 |
+| guttatus 118 | luteiventris 9 |
+| longirostris 115 | sp.nov.Alto_Pisones 0 |
+
 - [ ] Discuss MFCC features
 - [ ] Discuss resizing
 - [ ] Discuss data fusion (elevation)
