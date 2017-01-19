@@ -18,6 +18,7 @@ This page contains some notes, and questions for the weekly meetings.
 - [ ] Discuss resizing
 - [ ] Discuss data fusion (elevation)
 - [ ] Discuss evaluation (top 10, median 10, bottom 10) (validation data may be to sparse for a fair comparison)
+- [ ] Discuss noise reduction, could it be interesting to preproess the audio files even more?
 
 ## Results
 CubeRun MFCC without any augmentation at all (resized from 128x130 to 256x256).
