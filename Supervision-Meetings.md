@@ -28,6 +28,12 @@ CubeRun Spectrogram with data augmentation
 ResNet MFCC with data augmentation, and MWFD
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/2017_01_18_13:12:41_resnet_18.png]]
 
+## MFCC features
+128x130 MFCC matrix
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/mfcc.png]]
+
+256x256 MFCC matrix (resized)
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/mfcc_resized.png]]
 
 # Week 9
 
