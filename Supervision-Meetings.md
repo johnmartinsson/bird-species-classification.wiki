@@ -35,6 +35,9 @@ ResNet MFCC with data augmentation, and MWFD
 256x256 MFCC matrix (resized)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/mfcc_resized.png]]
 
+256x512 Log Spectrogram (reference)
+[[[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/logspectrogram.png]]
+
 # Week 9
 
 The baseline model has been evaluated on the large (~25000 file) data set. The results are close to what would be expected according to the paper, if not a bit better.
