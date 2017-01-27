@@ -20,6 +20,12 @@ In this plot the accuracy of each "chunk" is ordered by how many training sample
 
 We can see that there is a trend where the accuracy becomes smaller with less training samples, which is what one would expect, since the network will se the samples of the "small" sound classes less often, and thus learn them less well. However, the trend does not seem to be blowing up with a decreasing number of species, but it still performs rather evenly. Bear in mind that the largest sound classes has ~200 training samples, while the smallest ones have ~10 training samples, yet the prediction accuracy only varies from ~0.65 to ~0.48.
 
+- [ ] Try for baseline
+- [ ] Try for resnet
+- [ ] Length of song / classification (energy of signal?)
+- [ ] Check top 25 for baseline/resnet, check match
+- [ ] Recheck MFCCs
+
 # Week 10
 
 ## Discussion
