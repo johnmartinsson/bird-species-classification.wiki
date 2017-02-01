@@ -18,7 +18,7 @@ This page contains some notes, and questions for the weekly meetings.
 ## Accuracy of sound classes (sorted)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
 
-This plot clearly shows that the network performs very well for some classes, and extremely poorly for other classes. One would expect this to be mainly due to the uneven distribution of training samples for each class, however, the results of this is less than one might expect. Therefore there must be some other factor which enables the network to classify certain classes with ease, and other with great difficulty.
+This plot clearly shows that the network performs very well for some classes, and extremely poorly for other classes. One would expect this to be mainly due to the uneven distribution of training samples for each class, however, the effect of this is less than one might expect (as seen in the image below). Therefore there must be some other factor which enables the network to classify certain classes with ease, and other with great difficulty.
 
 It may be of interest to train a classifier on the top 100 classes, and the bot 100 classes to see if the results are consistent. That is, if the accuracy for the top 100 remains high, and the accuracy for the bot 100 classes remains low.
 
