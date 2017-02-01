@@ -11,6 +11,15 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 9](#week-9)
 * [Week 10](#week-10)
 * [Week 11](#week-11)
+* [Week 12](#week-12)
+
+# Week 12
+
+## Accuracy of 10% bins with respect to #training samples
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_ordered_by_trainingsamples.png]]
+
+## Accuracy of sound classes (sorted)
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
 
 # Week 11
 
