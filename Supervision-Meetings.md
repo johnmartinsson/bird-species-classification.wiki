@@ -21,7 +21,7 @@ This page contains some notes, and questions for the weekly meetings.
 - Perfomed sanity check on classification by implementing a simple method which takes a model, and a sound file as input and returns the predicted species. Just to ensure that it actually predicts a speces.
 - Maintanance work on code base (restructured how results are saved and stored).
 - Found and read a new ResNet publication (https://arxiv.org/pdf/1605.07146v3.pdf), which argues that the width of the network may be more important than depth due to **diminishing feature reuse**.
-- Tempogram input data
+- Tempogram input data (seems to take too much time to compute)
 
 ## Accuracy of sound classes (sorted)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
