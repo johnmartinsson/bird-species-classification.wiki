@@ -22,6 +22,8 @@ This plot clearly shows that the network performs very well for some classes, an
 
 It may be of interest to train a classifier on the top 100 classes, and the bot 100 classes to see if the results are consistent. That is, if the accuracy for the top 100 remains high, and the accuracy for the bot 100 classes remains low.
 
+It may also be of interest to run the training multiple times and see if the top 100, and bot 100 ramain roughly the same. If they do not it may be that the network gets stuck in different local optima which favors the prediction of some classes over others. If they do there is something fundamentally hard about the bot 100 classes.
+
 ## Accuracy of 10% bins with respect to #training samples
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_ordered_by_trainingsamples.png]]
 
