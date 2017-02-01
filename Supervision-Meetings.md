@@ -15,11 +15,19 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 12
 
+## Accuracy of sound classes (sorted)
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
+
+This plot clearly shows that the network performs very well for some classes, and extremely poorly for other classes. One would expect this to be mainly due to the uneven distribution of training samples for each class, however, the results of this is less than one might expect. Therefore there must be some other factor which enables the network to classify certain classes with ease, and other with great difficulty.
+
+It may be of interest to train a classifier on the top 100 classes, and the bot 100 classes to see if the results are consistent. That is, if the accuracy for the top 100 remains high, and the accuracy for the bot 100 classes remains low.
+
 ## Accuracy of 10% bins with respect to #training samples
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_ordered_by_trainingsamples.png]]
 
-## Accuracy of sound classes (sorted)
-[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
+The number of training samples for each sound class does affect the resulting accuracy for that class. However, not as much as one might expect.
+
+
 
 # Week 11
 
