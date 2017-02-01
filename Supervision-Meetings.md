@@ -15,6 +15,11 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 12
 
+## Done
+- Maintanance work on code base (restructured how results are saved and stored).
+- Found and read a new ResNet publication (https://arxiv.org/pdf/1605.07146v3.pdf), which argues that the width of the network may be more important than depth due to **diminishing feature reuse**.
+- Tempogram input data
+
 ## Accuracy of sound classes (sorted)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
 
