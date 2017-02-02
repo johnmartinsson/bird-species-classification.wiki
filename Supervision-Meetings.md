@@ -26,6 +26,7 @@ This page contains some notes, and questions for the weekly meetings.
 ## Questions
 
 - Which experiments would be interesting to run next?
+- Should we look into "Wide Residual Neural Networks" (https://arxiv.org/pdf/1605.07146v3.pdf)
 - The training/validation is split 90/10, which is the same as in the baseline, for comparable results. However, the rather small amount of validation data may make the validation set more suceptible to "bad choices". E.g., for small sound classes we have 1-2 data points, since these are randomly selected we may very well select two data points which are of poor quality making that sound class hard to predict for the classifier.
 
 ## Possible Problems
