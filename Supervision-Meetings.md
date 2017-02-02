@@ -23,6 +23,11 @@ This page contains some notes, and questions for the weekly meetings.
 - Found and read a new ResNet publication (https://arxiv.org/pdf/1605.07146v3.pdf), which argues that the width of the network may be more important than depth due to **diminishing feature reuse**.
 - Tempogram input data (**seems to take too much time to compute**)
 
+## Questions
+
+- Which experiments would be interesting to run next?
+- The training/validation is split 90/10, which is the same as in the baseline, for comparable results. However, the rather small amount of validation data may make the validation set more suceptible to "bad choices". E.g., for small sound classes we have 1-2 data points, since these are randomly selected we may very well select two data points which are of poor quality making that sound class hard to predict for the classifier.
+
 ## Possible Problems
 
 - Validation data not representative.
