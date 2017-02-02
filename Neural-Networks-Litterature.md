@@ -18,3 +18,7 @@ Mathematical Approach
 
 ## Academic Papers
 LeCun have written a great paper/tutorial on [tricks of the trade](http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf)
+
+## MFCCs
+
+- [Mel-Frequency Cepstral Coefficients](http://recognize-speech.com/feature-extraction/mfcc)
