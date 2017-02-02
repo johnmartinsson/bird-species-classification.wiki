@@ -43,7 +43,14 @@ It may also be of interest to run the training multiple times and see if the top
 
 The number of training samples for each sound class does affect the resulting accuracy for that class. However, not as much as one might expect.
 
-
+## Regarding MFCCs
+> "However, note that a lesser but still substantial improvement over the baseline MFCC system can
+> usually be attained simply by using the raw Mel spectral data as input rather than MFCCs. One of the
+> long-standing motivations for the MFCC transformation has been to reduce spectral data down to a lower
+> dimensionality while hoping to preserve most of the implicit semantic information; but as we have seen,
+> the random forest classifier performs well with high-dimensional input, and such data reduction is not
+> necessary and often holds back classification performance. Future investigators should consider using
+> Mel spectra as a baseline, rather than MFCCs as is common at present" - (https://arxiv.org/pdf/1405.6524.pdf)
 
 # Week 11
 
