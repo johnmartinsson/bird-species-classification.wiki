@@ -47,6 +47,8 @@ In [71]: len(a.intersection(res_bot_100, cube_top_100))
 Out[71]: 3
 ```
 
+As we can see the bot 100 sound classes for ResNet and CubeRun share around 50% of the same classes. Since we have ~800 classes if this were random we would expect 1/8 to be shared rather than 1/2, meaning that there probably is a pattern here. Neither does top 100 and bot 100 for the classifers seem to share many classes.
+
 ```python
 In [72]: len(a.intersection(res_top_200, cube_top_200))
 Out[72]: 139
@@ -60,6 +62,8 @@ Out[75]: 6
 In [76]: len(a.intersection(res_bot_200, cube_top_200))
 Out[76]: 8
 ```
+
+The top/bot 200 of ResNet and CubeRun share around 65% of the same sound classes, meaning that they perform well on a similar set of sound classes, and poorly on a similar set of sound classes. The top/bot sets share nearly no classes <5%.
 
 ## Accuracy of sound classes (sorted)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
