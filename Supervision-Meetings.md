@@ -85,7 +85,7 @@ It may also be of interest to run the training multiple times and see if the top
 
 The plot shows how the classification accuracy of each sound class (descending order) plotted in the same graph as the mean energy of the training (green line), and validation (blue line) samples. The mean energy of a the data points of a sound class is simply the total sum of the amplitude spectrogram for each data point in the sound class divided by the total number of data points.
 
-We can see that the energy distribution of the training set, and validation set are similar, however, it is not possible to make any correlation between classification accuracy and the mean energy in the data points.
+We can see that the energy distribution of the training set, and validation set are similar, however, it is not possible to make any correlation between classification accuracy and the mean energy in the data points. With the exception of the sound class with the worst validation accucary, where the validation data barely contains any energy at all. This may explain why these validation recordings was barely audible.
 
 ## Accuracy of 10% bins with respect to #training samples
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_ordered_by_trainingsamples.png]]
