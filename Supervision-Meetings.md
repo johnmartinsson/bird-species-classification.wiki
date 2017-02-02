@@ -80,6 +80,11 @@ It may be of interest to train a classifier on the top 100 classes, and the bot 
 
 It may also be of interest to run the training multiple times and see if the top 100, and bot 100 ramain roughly the same. If they do not it may be that the network gets stuck in different local optima which favors the prediction of some classes over others. If they do there is something fundamentally hard about the bot 100 classes. However, with the current computational resources available this investigation may not be feasible. (Each training round takes roughly 3 days to complete.) But we could take a subset of say 50 sound classes, train on them a couple of times and see if the problems remain, and how each training round affects them.
 
+## Accuracy with respect to mean energy in samples
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_and_energy.png]]
+
+The plot shows how the classification accuracy of each sound class (descending order) plotted in the same graph as the mean energy of the training (green line), and validation (blue line) samples. The mean energy of a the data points of a sound class is simply the total sum of the amplitude spectrogram for each data point in the sound class divided by the total number of data points.
+
 ## Accuracy of 10% bins with respect to #training samples
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/accuracy_ordered_by_trainingsamples.png]]
 
