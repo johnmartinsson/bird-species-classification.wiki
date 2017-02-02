@@ -21,13 +21,45 @@ This page contains some notes, and questions for the weekly meetings.
 - Perfomed sanity check on classification by implementing a simple method which takes a model, and a sound file as input and returns the predicted species. Just to ensure that it actually predicts a speces.
 - Maintanance work on code base (restructured how results are saved and stored).
 - Found and read a new ResNet publication (https://arxiv.org/pdf/1605.07146v3.pdf), which argues that the width of the network may be more important than depth due to **diminishing feature reuse**.
-- Tempogram input data (seems to take too much time to compute)
+- Tempogram input data (**seems to take too much time to compute**)
 
 ## Possible Problems
 
 - Validation data not representative.
 
 I trained the CubeRun model on the small dataset, and manually inspected the sound class with worst classification accuracy (0%). By listening to the validation samples, and training samples I realized that the validation samples were barely audible, and the amount of actual bird vocals present was very low. In contrast, the training samples had lots of distinct bird vocals. Since the amount of validation samples for each class is quite low, as low as 1-2 for some classes, it can be the case that the randomly selected validation samples are really bad recordings, leading to an extremely bad validation accuracy for that class.
+
+## Intersection between top/bot 100/200 of Resnet and Cuberun
+It could be interesting to know if the ResNet and CubeRun have problem with the same sound classes.
+
+
+```python
+In [68]: len(a.intersection(res_top_100, cube_top_100))
+Out[68]: 31
+
+In [69]: len(a.intersection(res_bot_100, cube_bot_100))
+Out[69]: 54
+
+In [70]: len(a.intersection(res_top_100, cube_bot_100))
+Out[70]: 2
+
+In [71]: len(a.intersection(res_bot_100, cube_top_100))
+Out[71]: 3
+```
+
+```python
+In [72]: len(a.intersection(res_top_200, cube_top_200))
+Out[72]: 139
+
+In [73]: len(a.intersection(res_bot_200, cube_bot_200))
+Out[73]: 127
+
+In [75]: len(a.intersection(res_top_200, cube_bot_200))
+Out[75]: 6
+
+In [76]: len(a.intersection(res_bot_200, cube_top_200))
+Out[76]: 8
+```
 
 ## Accuracy of sound classes (sorted)
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/sound_class_sorted_by_accuracy.png]]
