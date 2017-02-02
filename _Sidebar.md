@@ -1,5 +1,5 @@
 - [Home](https://github.com/johnmartinsson/bird-species-classification/wiki/Home)
-- [Neural Networks Literature](https://github.com/johnmartinsson/bird-species-classification/wiki/Neural-Networks-Litterature)
+- [Literature](https://github.com/johnmartinsson/bird-species-classification/wiki/Neural-Networks-Litterature)
 - [Experiments](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiments)
   - [Experiment 1](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-1)
   - [Experiment 2](https://github.com/johnmartinsson/bird-species-classification/wiki/Experiment-2)
