@@ -15,6 +15,12 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 12
 
+## Meeting
+- Try all optimizers
+- Train 10 times for CubeRun/ResNet and check variance of top/bot
+- Train MFCCs with less features
+- Train on bot/top 100
+
 ## Done
 - Training Resnet and CubeRun on large dataset.
 - Performed sanity check on MFCC input data
