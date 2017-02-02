@@ -101,6 +101,8 @@ The number of training samples for each sound class does affect the resulting ac
 > necessary and often holds back classification performance. Future investigators should consider using
 > Mel spectra as a baseline, rather than MFCCs as is common at present" - (https://arxiv.org/pdf/1405.6524.pdf)
 
+There are also results in this paper showing that there could be a sweet spot for the number of features used when using MFCCs: http://www98.griffith.edu.au/dspace/bitstream/handle/10072/54461/81896_1.pdf?sequence=1 (page 8)
+
 # Week 11
 
 In this plot the accuracy of each "chunk" is ordered by how many training samples are available. That is, the average accuracy of the 10% of the species with the most training samples available is plotted at x=0, and so forth.
