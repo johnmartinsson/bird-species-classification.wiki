@@ -50,6 +50,14 @@ The characteristic of this curve stays the same, however, it is shifted towards 
 
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_resnet_sound_class_by_accuracy.png]]
 
+- Top 1: 0.42570281124497994
+- Top 2: 0.5381526104417671
+- Top 3: 0.6104417670682731
+- Top 4: 0.6305220883534136
+- Top 5: 0.678714859437751
+- Mean Average Precision:  0.48241371466
+- Area Under Curve:  0.895622895623
+
 Similar results as for CubeRun can be observed for ResNet when training on bot 100.
 
 ## Train 10 times for CubeRun/ResNet and check variance
