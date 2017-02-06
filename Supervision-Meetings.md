@@ -25,6 +25,23 @@ The only two optimizers which give decent results are Adadelta and Stochastic Gr
 
 ## Training on Bot 100
 
+Training the network only on the 100 sound classes on which is performs worst may give some insight into what the underlying problem could be.
+
+### CubeRun
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/history_bot_100_cuberun.png]]
+The validation accuracy stays very low while training on these classes, indicating that these classes are actually harder to learn.
+
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_cuberun_sound_class_by_accuracy.png]]
+The characteristic of this curve stays the same, however, it is shifted towards the left which indicates worse performance.
+
+- Top 1: 0.410958904109589
+- Top 2: 0.5205479452054794
+- Top 3: 0.6118721461187214
+- Top 4: 0.6621004566210046
+- Top 5: 0.6986301369863014
+- Mean Average Precision:  0.473481438051
+- Area Under Curve:  0.902126285688
+
 ## Train 10 times for CubeRun/ResNet and check variance
 
 ## Training using less MFCCs
