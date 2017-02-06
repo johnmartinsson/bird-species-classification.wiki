@@ -33,6 +33,7 @@ Training the network only on the 100 sound classes on which is performs worst ma
 The validation accuracy stays very low while training on these classes, indicating that these classes are actually harder to learn. The validation loss is in fact increasing.
 
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_cuberun_sound_class_by_accuracy.png]]
+
 The characteristic of this curve stays the same, however, it is shifted towards the left which indicates worse performance.
 
 - Top 1: 0.410958904109589
