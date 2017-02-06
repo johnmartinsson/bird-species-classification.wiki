@@ -44,6 +44,10 @@ The characteristic of this curve stays the same, however, it is shifted towards 
 - Mean Average Precision:  0.473481438051
 - Area Under Curve:  0.902126285688
 
+### ResNet
+
+
+
 ## Train 10 times for CubeRun/ResNet and check variance
 
 ## Training using less MFCCs
