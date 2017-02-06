@@ -23,6 +23,12 @@ Training the CubeRun model on the small data set with seven different optimizers
 
 The only two optimizers which give decent results are Adadelta and Stochastic Gradient Decent.
 
+## Training on Bot 100
+
+## Train 10 times for CubeRun/ResNet and check variance
+
+## Training using less MFCCs
+
 # Week 12
 
 ## Meeting
