@@ -46,7 +46,11 @@ The characteristic of this curve stays the same, however, it is shifted towards 
 
 ### ResNet
 
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/history_bot_100_resnet.png]]
 
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_resnet_sound_class_by_accuracy.png]]
+
+Similar results as for CubeRun can be observed for ResNet when training on bot 100.
 
 ## Train 10 times for CubeRun/ResNet and check variance
 
