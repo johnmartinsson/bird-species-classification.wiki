@@ -12,6 +12,12 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 10](#week-10)
 * [Week 11](#week-11)
 * [Week 12](#week-12)
+* [Week 13](#week-13)
+
+# Week 13
+
+## Optimizers
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/optimizer_history.png]]
 
 # Week 12
 
