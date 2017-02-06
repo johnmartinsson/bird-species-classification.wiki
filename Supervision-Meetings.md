@@ -19,6 +19,10 @@ This page contains some notes, and questions for the weekly meetings.
 ## Optimizers
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/optimizer_history.png]]
 
+Training the CubeRun model on the small data set with seven different optimizers. The default parameters from the keras library was used for all optimizers except Stochastic Gradient Decent which uses a parameter configuration which is close to the baseline.
+
+The only two optimizers which give decent results are Adadelta and Stochastic Gradient Decent.
+
 # Week 12
 
 ## Meeting
