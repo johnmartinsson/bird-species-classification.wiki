@@ -44,6 +44,10 @@ The characteristic of this curve stays the same, however, it is shifted towards 
 - Mean Average Precision:  0.473481438051
 - Area Under Curve:  0.902126285688
 
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/history_bot_100_2_cuberun.png]]
+
+Training on same species (bot 100) but with a reshuffled data set (train/valid 90/10).
+
 ### ResNet
 
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/history_bot_100_resnet.png]]
