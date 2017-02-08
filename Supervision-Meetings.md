@@ -66,6 +66,31 @@ Similar results as for CubeRun can be observed for ResNet when training on bot 1
 
 ## Train 10 times for CubeRun/ResNet and check variance
 
+```python
+In [16]: a.intersection_all([bot_10_1, bot_10_2, bot_10_3, bot_10_4, bot_10_5])
+Out[16]: 
+['nigricollis',
+ 'affinis',
+ 'conspicillatus',
+ 'fuscorufa',
+ 'amazonum',
+ 'chrysoptera']
+
+In [17]: a.intersection_all([top_10_1, top_10_2, top_10_3, top_10_4, top_10_5])
+Out[17]: 
+['rufimarginatus',
+ 'erythrocercum',
+ 'martinicus',
+ 'brissonii',
+ 'chloropterus',
+ 'certhia',
+ 'albescens']
+
+In [18]: a.intersection_all([top_10_1, top_10_2, top_10_3, top_10_4, top_10_5, bot_10_1, bot_10
+    ...: _2, bot_10_3, bot_10_4, bot_10_5])
+Out[18]: []
+```
+
 ## Training using less MFCCs
 
 # Week 12
