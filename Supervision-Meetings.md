@@ -30,6 +30,8 @@ This page contains some notes, and questions for the weekly meetings.
 
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_resnet_18_confusion_matrix.png]]
 
+In this confusion matrix there seems to be some structure in the confusions, and there sort of a line vertically along sound class 42(?). Meaning that the network may favor this class as a prediction.
+
 
 ## Optimizers
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/optimizer_history.png]]
