@@ -16,6 +16,10 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 13
 
+- Confusion Matrix
+- Strategies on Generalization
+- Run 240 bot 100
+
 ## Optimizers
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/optimizer_history.png]]
 
@@ -24,6 +28,9 @@ Training the CubeRun model on the small data set with seven different optimizers
 The only two optimizers which give decent results are Adadelta and Stochastic Gradient Decent.
 
 ## Training on Bot 100
+
+- Fundamental difference between data and method.
+
 
 Training the network only on the 100 sound classes on which is performs worst may give some insight into what the underlying problem could be.
 
