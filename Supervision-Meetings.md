@@ -93,6 +93,10 @@ Out[18]: []
 
 ## Training using less MFCCs
 
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/few_mfccs_resnet_34.png]]
+
+It is obvious on the small data set that the Residual Neural Network is not as stable in validation accuracy, the variance of "generalization" is quite high. It may be that the network is more prone to overfitting.
+
 # Week 12
 
 ## Meeting
