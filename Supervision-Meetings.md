@@ -15,10 +15,21 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 13](#week-13)
 
 # Week 13
-
 - Confusion Matrix
 - Strategies on Generalization
 - Run 240 bot 100
+
+## Confusion Matrix
+
+### CubeRun Bot 100
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_cuberun_confusion_matrix_1.png]]
+
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_cuberun_confusion_matrix_2.png]]
+
+### ResNet Bot 100
+
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/bot_100_resnet_18_confusion_matrix.png]]
+
 
 ## Optimizers
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/optimizer_history.png]]
