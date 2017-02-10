@@ -13,6 +13,15 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 11](#week-11)
 * [Week 12](#week-12)
 * [Week 13](#week-13)
+* [Week 14](#week-14)
+
+# Week 14
+
+## Possible Explanation for Confusion
+
+Looking at the confusion matrix for the bot 100 sound classes for the residual network we can see that the network tends to predict sample points as sound class 12, or 42 they get 14 and 15 predictions respectively while other classes get around 2-4 predictions.
+
+The amount of training segments for sound class 12 and 42 is 359 and 756 respectively, while the amount of training segments for other sound classes is on average less than 100 segments, probably around 70 (by manual observation). Meaning that the sound classes which the network favors are probably over represented.
 
 # Week 13
 - Confusion Matrix
