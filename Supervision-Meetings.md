@@ -20,10 +20,21 @@ This page contains some notes, and questions for the weekly meetings.
 
 ## Discuss Report
 
-- [ ] Structure
-- [ ] Baseline
-- [ ] Results
-- [ ] Methods
+- [x] Structure
+- [x] Baseline
+- [x] Results
+- [x] Methods
+
+### Results
+- Figure out points to make
+- What evidence do we have for this?
+- Add results which do not really support the main points but could be interesting to round up to an Appendix.
+- Running times for the networks
+
+### Methods
+- Version number of libraries
+- How do one recreate the plots?
+- What hardware is used?
 
 ## Discuss Data Fusion
 
