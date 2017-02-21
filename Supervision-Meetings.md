@@ -14,6 +14,20 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 12](#week-12)
 * [Week 13](#week-13)
 * [Week 14](#week-14)
+* [Week 15](#week-15)
+
+# Week 15
+
+## Discuss Report
+
+- [ ] Structure
+- [ ] Baseline
+- [ ] Results
+- [ ] Methods
+
+## Discuss Data Fusion
+
+Show histogram plots of elevation for each sound class.
 
 # Week 14
 
