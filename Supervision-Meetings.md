@@ -19,9 +19,13 @@ This page contains some notes, and questions for the weekly meetings.
 
 # Week 16
 
-- [ ] Run 2 x Resnet experiments for whole data set
+- [x] Run 2 x Resnet experiments for whole data set
 - [ ] Make plots reproducible (rewrite some old plot code)
-- [ ] Separate Evaluation and Predicitions
+- [x] Separate Evaluation and Predicitions
+
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/decending_accuracy_by_sound_class.png]]
+
+
 
 # Week 15
 
