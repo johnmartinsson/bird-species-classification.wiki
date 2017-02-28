@@ -15,6 +15,13 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 13](#week-13)
 * [Week 14](#week-14)
 * [Week 15](#week-15)
+* [Week 16](#week-16)
+
+# Week 16
+
+- [ ] Run 2 x Resnet experiments for whole data set
+- [ ] Make plots reproducible (rewrite some old plot code)
+- [ ] Separate Evaluation and Predicitions
 
 # Week 15
 
