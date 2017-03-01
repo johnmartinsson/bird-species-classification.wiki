@@ -26,7 +26,7 @@ This page contains some notes, and questions for the weekly meetings.
 ## Altitude Information
 
 || With | Without |
-----
+|---|---|---|
 | Top-1 | 0.645 | 0.637 |
 | Top-5 | 0.815 | 0.801 |
 | MAP   | 0.685 | 0.675 |
