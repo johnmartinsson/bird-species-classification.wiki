@@ -25,7 +25,7 @@ This page contains some notes, and questions for the weekly meetings.
 
 ## Altitude Information
 
-|| With | Without |
+| CubeRun | With | Without |
 |---|---|---|
 | Top-1 | 0.645 | 0.637 |
 | Top-5 | 0.815 | 0.801 |
