@@ -41,6 +41,8 @@ The most notable improvement is on the **coverage error** where we on average ne
 
 [[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/training_samples_by_number_of_predictions.png]]
 
+The number of predictions for a class are higher than expected when there are many training segments, and lower than expected when there are few training segments.
+
 # Week 15
 
 ## Discuss Report
