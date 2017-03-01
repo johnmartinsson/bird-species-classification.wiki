@@ -25,6 +25,14 @@ This page contains some notes, and questions for the weekly meetings.
 
 ## Altitude Information
 
+The majority of the recordings in the BirdCLEF 2016 data set have meta data containing the elevation at which the bird song was recorded. This information could probably be used to improve classification accuracy.
+
+Let Y = {y_1, ..., y_n} be the sound classes of the data set (n = 999), and let T = {r_1, ..., r_m} be the training set. Let e(r) be a function which returns the elevation of recording r, and let f(r) be a true classifier which returns the sound class of r. We then create the elevation observations for each sound class y_i in Y by O_i = {e(r) | f(r) = y_i} for i = 1, ..., n. A stochastic process X_i with the distribution N(mu_i, sigma_i) is estimated for each O_i, where mu_i = mean(O_i) and sigma_i = std(O_i). The classification of a recording r can now be done by combining classifier_score = f_w(r) = (p_1, ..., p_n), and elevation_score = (P(X_1 = e(r)), ..., P(X_n = e(r))), where f_w is the classifier parametrized by w, p_i is the estimated probability that r belongs to sound class y_i.
+
+The final classification is then (p_1 * P(X_1 = e(r)), ..., p_n * P(X_n = e(r))
+
+Possible problems with this approach are that number of elevation observations are not enough to get a good estimate of the distribution.
+
 | CubeRun | With | Without |
 |---|---|---|
 | Top-1 | 0.645 | 0.637 |
