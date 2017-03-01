@@ -35,7 +35,7 @@ This page contains some notes, and questions for the weekly meetings.
 | Label Ranking Average Precision | 0.724 | 0.714 |
 | Ranking Loss | 0.020| 0.025|
 
-The most notable improvement is on the **coverage error** where we on average need to predict the 20 most probably classes to cover all ground truth labels instead of 25.
+The most notable improvement is on the **coverage error** where we on average need to predict the 20 most probable classes to cover all ground truth labels instead of 25.
 
 ## Training Samples and Confusion
 
