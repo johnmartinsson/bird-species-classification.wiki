@@ -33,7 +33,7 @@ The final classification is then (p_1 * P(X_1 = e(r)), ..., p_n * P(X_n = e(r))
 
 We need to look into how these probabilities should be combined, and what Bayes Theorem says about this.
 
-Possible problems with this approach are that number of elevation observations are not enough to get a good estimate of the distribution.
+A possible problem with this approach is that number of elevation observations are not enough to get a good estimate of the distribution.
 
 | CubeRun | With | Without |
 |---|---|---|
