@@ -23,8 +23,18 @@ This page contains some notes, and questions for the weekly meetings.
 - [ ] Make plots reproducible (rewrite some old plot code)
 - [x] Separate Evaluation and Predicitions
 
-[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/decending_accuracy_by_sound_class.png]]
+## Altitude Information
 
+|| With | Without |
+| Top-1 | 0.645 | 0.637 |
+| Top-5 | 0.815 | 0.801 |
+| MAP   | 0.685 | 0.675 |
+| AUROC | 0.977 | 0.969 |
+| Coverage Error | 20.7 | 25.6 |
+| Label Ranking Average Precision | 0.724 | 0.714 |
+| Ranking Loss | 0.020| 0.025|
+
+## Training Samples and Confusion
 
 
 # Week 15
