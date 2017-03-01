@@ -39,6 +39,7 @@ The most notable improvement is on the **coverage error** where we on average ne
 
 ## Training Samples and Confusion
 
+[[https://github.com/johnmartinsson/bird-species-classification/blob/master/images/training_samples_by_number_of_predictions.png]]
 
 # Week 15
 
