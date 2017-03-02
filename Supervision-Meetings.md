@@ -39,7 +39,7 @@ Using Bayes Thm.
 
 where A is the event that r is species y, and X is the event that the elevation is e(r).
 
-A possible problem with this approach is that number of elevation observations are not enough to get a good estimate of the distribution.
+A possible problem with this approach is that number of elevation observations are not enough to get a good estimate of the distribution. Meaning that if a recording of a bird is made at an "unusual" elevation where it has not been observed before could result in a false classification.
 
 | CubeRun | With | Without |
 |---|---|---|
