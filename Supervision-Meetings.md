@@ -16,6 +16,13 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 14](#week-14)
 * [Week 15](#week-15)
 * [Week 16](#week-16)
+* [Week 17](#week 17)
+
+# Week 17
+
+- Meta-Data Fusion: could be seen as a weighted ranking rather than a computation of probabilities.
+- The PDF of the random variables X estimated by the observed elevations O are now Gaussian + Uniform, weighted towards Gaussian if |O| is large.
+- Do we have enough results to concentrate on the write-up?
 
 # Week 16
 
