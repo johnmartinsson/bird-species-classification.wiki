@@ -16,7 +16,23 @@ This page contains some notes, and questions for the weekly meetings.
 * [Week 14](#week-14)
 * [Week 15](#week-15)
 * [Week 16](#week-16)
-* [Week 17](#week 17)
+* [Week 17](#week-17)
+* [Week 19](#week-19)
+
+# Week 19
+Discussed the thesis report:
+
+- [ ] Descriptive statistics for elevation data should be included.
+- [ ] Discussion should be somewhat selfcontained (~2 pages), and include
+  - [ ] what we set out to do,
+  - [ ] what we have done,
+  - [ ] main findings,
+  - [ ] what went wrong, and what can we learn from this,
+  - [ ] what could be done in the future,
+  - [ ] what open questions are there.
+
+that is, the results of the thesis should be put into a broader perspective.
+
 
 # Week 17
 
